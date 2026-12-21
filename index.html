@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050b12">
+<meta name="description" content="VORTEX-70 高速直驱离心叶轮：真实 B-rep、1D/解析筛算、离线交互 3D 与设计评审包。概念设计，非生产放行。">
+<title>VORTEX-70 — 高速直驱离心叶轮 · 设计评审</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="VORTEX-70 首页"><strong>VORTEX-70</strong><span>B1 / CONCEPT REVIEW</span></a>
+  <nav class="nav" aria-label="主导航">
+    <a href="#needs">需求</a>
+    <a href="#inputs">逻辑</a>
+    <a href="#viewer">交互 3D</a>
+    <a href="#anatomy">构造</a>
+    <a href="#checks">筛算</a>
+    <a href="#method">边界</a>
+    <a class="nav-cta" href="#downloads">DOWNLOADS ↘</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-visual"><img src="assets/hero_render.png" alt="VORTEX-70 钛合金离心叶轮三维棚拍渲染：7 片主叶片与 7 片分流叶片围绕中心通孔展开" fetchpriority="high"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="kicker">VORTEX-70 / BASELINE B1 · CONCEPT DESIGN</div>
+      <h1>VORTEX<span class="slash">/</span><span class="num">70</span></h1>
+      <div class="hero-sub"><span class="cn">高速直驱离心叶轮</span><span class="en">60 kW FUEL-CELL COMPRESSOR&nbsp;&nbsp;·&nbsp;&nbsp;DESIGN REVIEW</span></div>
+      <p class="hero-lede">为 60 kW 级燃料电池空压机而生：在 Ø75 mm 的包络内，把 14 片三元扭曲叶片、轮毂与后盘做成一个可复核的真实 B-rep。</p>
+    </div>
+    <div class="hero-facts" aria-label="三个关键数字">
+      <div class="hero-fact"><div class="v">85,000<em>rpm</em></div><div class="k">名义转速 · 高速直驱</div></div>
+      <div class="hero-fact"><div class="v">2.06<em>PR*</em></div><div class="k">1D 滑移–连续筛算 · 假设 η 0.78</div></div>
+      <div class="hero-fact"><div class="v">7<em>+</em>7</div><div class="k">主叶片 + 分流叶片</div></div>
+    </div>
+  </div>
+  <div class="hero-meta">* 1D SCREENING ONLY · NOT CFD / NOT FEA / NOT FOR PRODUCTION</div>
+  <div class="hero-scroll" aria-hidden="true">SCROLL TO EXPLORE</div>
+</section>
+
+<section class="section dark2" id="needs">
+  <div class="wrap">
+    <div class="eyebrow">00&nbsp;&nbsp;/&nbsp;&nbsp;THE REAL NEED</div>
+    <div class="needs-grid">
+      <div>
+        <p class="statement">电堆要更干净的空气。叶轮要在 <span class="cy">75 mm</span> 内，把 <span class="cy">0.070 kg/s</span> 的空气推过 <span class="cy">1.90</span> 压比，并以 <span class="cy">85,000 rpm</span> 直驱旋转。</p>
+        <p class="lead" style="max-width:610px;">这不是一张漂亮的概念图，而是一份能被工程师拆开追问的基线：几何是否按冻结定义做出，数字是否从真实模型而来，哪些结论还不能下。</p>
+      </div>
+      <div class="need-list">
+        <div class="need"><div class="n">01</div><div><h3>气动：一维给出方向</h3><p>Euler 比功、Stanitz 滑移与出口连续性必须在同一假设下闭合；预测值不能冒充实测。</p></div></div>
+        <div class="need"><div class="n">02</div><div><h3>几何：一个真正的实体</h3><p>轮毂、后盘、7 主 + 7 分流叶片融合为单一有效封闭 B-rep，Ø12 mm 通孔保持贯穿，而不是渲染壳。</p></div></div>
+        <div class="need"><div class="n">03</div><div><h3>结构：把筛算说成筛算</h3><p>孔边周向应力给出量级与裕度；不把等厚圆盘公式包装成 FEA 或强度认证。</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="inputs">
+  <div class="wrap">
+    <div class="inputs-grid">
+      <div class="inputs-copy">
+        <div class="eyebrow">01&nbsp;&nbsp;/&nbsp;&nbsp;FROZEN INPUTS &amp; DESIGN LOGIC</div>
+        <h2>冻结定义，<br/>决定每个数字。</h2>
+        <p class="lead">唯一事实来源是 <span class="mono" style="color:#a9d7e3;font-size:.82em;">素材包/design_inputs.json</span>，版本 B1。坐标、单位、阵列、积叠和厚度定义先被完整读取，再进入几何与公式。</p>
+        <div class="spec-list">
+          <div class="spec-row"><span class="k">工况 / OPERATING</span><span class="v">干空气理想气体 · 0.070 kg/s · T₀₁ 298.15 K · P₀₁ 101.325 kPa(a)</span><span class="n">85,000 rpm</span></div>
+          <div class="spec-row"><span class="k">材料 / MATERIAL</span><span class="v">Ti-6Al-4V (Grade 5) · 筛算基准</span><span class="n">Rp0.2 880 MPa</span></div>
+          <div class="spec-row"><span class="k">叶片 / BLADING</span><span class="v">半开式 · 7 主（m 0→1）+ 7 分流（m 0.42→1，半节距，0.9× 厚度）</span><span class="n">14 片</span></div>
+          <div class="spec-row"><span class="k">包络 / ENVELOPE</span><span class="v">R2 37.5 mm · 出口叶高 6.0 mm · 通孔 Ø12.0 mm · 后端面中心为原点</span><span class="n">Ø75 × 31.5 mm</span></div>
+          <div class="spec-row"><span class="k">限值 / LIMITS</span><span class="v">最小法向厚度 ≥ 0.30 mm · 叶尖速度 ≤ 380 m/s · M_rel ≤ 0.80 · SF ≥ 1.5</span><span class="n">冻结目标</span></div>
+        </div>
+        <div class="step-grid">
+          <div class="step"><div class="sn">01 / INTERPOLATE</div><h3>PCHIP 保形</h3><p>子午 r、z 与 β 各自按冻结站位插值，无振铃，端值精确。</p></div>
+          <div class="step"><div class="sn">02 / INTEGRATE</div><h3>2001 点积分</h3><p>θ_c(m,u)=∫cotβ/r·ds/dm dm；前缘径向积叠 θ_c(0,u)=0。</p></div>
+          <div class="step"><div class="sn">03 / THICKEN</div><h3>真实法向偏置</h3><p>S± = C ± (t/2)·N；两端半圆边；截面整体做小幅包络平移 + 0.30 mm 根部延伸。</p></div>
+          <div class="step"><div class="sn">04 / FUSE</div><h3>逐一布尔</h3><p>每片与轮毂融合后检查 valid、单体与正体积，最终只留一个实体。</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="formula-panel">
+          <div class="formula-cap">CAMBER LAW&nbsp;&nbsp;/&nbsp;&nbsp;三元中面与包角</div>
+          <div class="formula">θ<span style="font-size:.62em;vertical-align:.25em;">c</span>(m,u) = <span class="cy">∫</span><sub>0</sub><sup>m</sup> <span style="font-size:.74em;">cot β(m,u) / r(m,u) · ds<sub>u</sub>/dm</span> dm</div>
+          <div class="formula-note">β 自切向向子午向量起：出口 β₂ = 55°，即相对径向反弯 35°。u=0 为轮毂流面，u=1 为自由叶尖包络——不是机匣。</div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid var(--line);margin-top:24px;">
+          <div style="padding:16px 14px 18px 0;"><div class="en" style="font-size:27px;font-weight:600;line-height:1;">130.4°</div><div class="small" style="font-size:11px;margin-top:6px;">HUB WRAP&nbsp;&nbsp;/&nbsp;&nbsp;u=0</div></div>
+          <div style="padding:16px 14px 18px 18px;border-left:1px solid var(--line);"><div class="en" style="font-size:27px;font-weight:600;line-height:1;color:var(--cyan);">118.4°</div><div class="small" style="font-size:11px;margin-top:6px;">MIDSPAN&nbsp;&nbsp;/&nbsp;&nbsp;u=0.5</div></div>
+          <div style="padding:16px 0 18px 18px;border-left:1px solid var(--line);"><div class="en" style="font-size:27px;font-weight:600;line-height:1;">124.6°</div><div class="small" style="font-size:11px;margin-top:6px;">TIP WRAP&nbsp;&nbsp;/&nbsp;&nbsp;u=1</div></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:25px;">
+          <div><div class="en" style="font-size:10px;letter-spacing:.15em;color:var(--cyan);">MAX THICKNESS&nbsp;&nbsp;/&nbsp;&nbsp;mm</div><div style="font-size:14px;color:#cddce7;margin-top:9px;line-height:1.8;">2.20 → 1.60 → 1.10<br><span class="small">u = 0 / 0.5 / 1 的叶高线性律</span></div></div>
+          <div><div class="en" style="font-size:10px;letter-spacing:.15em;color:var(--copper);">NOMINAL MINIMUM&nbsp;&nbsp;/&nbsp;&nbsp;mm</div><div class="en" style="font-size:27px;color:#f1f8fc;margin-top:4px;font-weight:600;">0.317</div><div class="small" style="font-size:11px;">分流叶片尾缘 / 叶尖 · 限值 0.30</div></div>
+        </div>
+        <div style="margin-top:24px;padding:15px 17px;border-left:2px solid var(--cyan);background:rgba(12,39,53,.36);"><p class="small" style="margin:0;color:#a9c1d3;">所有曲线、截面与限值都由代码实际计算并写入 <a href="downloads/metrics.json" style="color:#9ddce8;">metrics.json</a>；这里没有手填的“目标冒充结果”。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section viewer-section" id="viewer">
+  <div class="wrap">
+    <div class="viewer-head">
+      <div><div class="eyebrow">02&nbsp;&nbsp;/&nbsp;&nbsp;ROTATE THE REAL THING</div><h2>把叶轮拿在手里看。</h2></div>
+      <p>这里加载的是由最终 B-rep 网格化得到的 GLB，不是视频或预渲染序列。拖动、缩放、切视图，检查每一片叶尖。</p>
+    </div>
+    <div class="viewer-layout">
+      <div class="viewer-col-main">
+        <div class="viewer-bar" role="group" aria-label="模型视图控制">
+          <button class="view-btn" type="button" data-view="iso" aria-pressed="true" disabled>等轴测</button>
+          <button class="view-btn" type="button" data-view="inlet" aria-pressed="false" disabled>进气端</button>
+          <button class="view-btn" type="button" data-view="rear" aria-pressed="false" disabled>后盘端</button>
+          <button class="view-btn" type="button" data-view="top" aria-pressed="false" disabled>俯视</button>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <button class="tool-btn" type="button" id="wireframe-toggle" aria-pressed="false" disabled>线框模式</button>
+          <button class="tool-btn" type="button" id="reset-view" disabled>重置视图</button>
+        </div>
+        <div class="viewer-card" id="viewer-stage">
+          <div class="viewer-loading" id="viewer-loading"><div class="loader-ring" aria-hidden="true"></div><span>LOADING REAL B-REP MESH</span></div>
+          <div class="viewer-error" id="viewer-error" hidden></div>
+          <canvas id="impeller-canvas" tabindex="0" aria-label="VORTEX-70 可旋转三维叶轮模型。拖拽旋转，滚轮或双指缩放，方向键旋转，Home 键重置。"></canvas>
+        </div>
+        <div class="viewer-hint"><span>拖拽旋转&nbsp;&nbsp;·&nbsp;&nbsp;滚轮缩放&nbsp;&nbsp;·&nbsp;&nbsp;双击重置&nbsp;&nbsp;·&nbsp;&nbsp;键盘方向键也可操作</span><span>触屏：单指旋转&nbsp;&nbsp;·&nbsp;&nbsp;双指缩放</span></div>
+      </div>
+      <aside class="viewer-side" aria-label="模型实测">
+        <div class="vs-label">LIVE MODEL&nbsp;&nbsp;/&nbsp;&nbsp;REAL MASS PROPERTIES</div>
+        <div class="vs-metrics">
+          <div class="vs-metric"><div class="v">0.2662<span class="en" style="font-size:11px;color:var(--cyan);margin-left:4px;">kg</span></div><div class="k">B-rep 质量 · Ti-6Al-4V</div></div>
+          <div class="vs-metric"><div class="v">60.09<span class="en" style="font-size:11px;color:var(--cyan);margin-left:4px;">cm³</span></div><div class="k">体积 · GProp 积分</div></div>
+          <div class="vs-metric"><div class="v">75.0 × 31.5<span class="en" style="font-size:11px;color:var(--cyan);margin-left:4px;">mm</span></div><div class="k">包络 · 直径 × 轴向</div></div>
+          <div class="vs-metric"><div class="v">0.377<span class="en" style="font-size:11px;color:var(--cyan);margin-left:4px;">mm</span></div><div class="k">最小法向壁厚 · 网格射线</div></div>
+        </div>
+        <div class="vs-divider"></div>
+        <ul class="vs-notes">
+          <li>同一 B-rep 网格化为 STL 与 GLB，公差 0.022 mm / 0.13 rad。</li>
+          <li>28 次截面圆周交点 → 最终实体上实测 <b>14 片叶片</b>。</li>
+          <li>真实法向偏置厚度与省略的 0.8 mm 叶根圆角记录在 <a href="#method" style="color:#a6d6e3;">方法与边界</a>。</li>
+        </ul>
+        <div class="vs-divider"></div>
+        <a class="vs-cta" href="downloads/VORTEX-70_baseline.glb" download>下载用于本视图的 GLB&nbsp;&nbsp;↗</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="anatomy">
+  <div class="wrap">
+    <div class="anatomy-grid">
+      <div>
+        <div class="img-frame"><img src="assets/render_anatomy.png" alt="构造分解渲染：轮毂母体位于下方，主叶片与分流叶片以真实尺度分别悬浮在上方两侧，仅作构造分解示意"></div>
+        <div class="img-cap"><span>03 / CONSTRUCTION ANATOMY</span><span>同一套参数化代码 · 真实尺度 · 非装配关系</span></div>
+      </div>
+      <div class="anatomy-copy">
+        <div class="eyebrow">03&nbsp;&nbsp;/&nbsp;&nbsp;HOW IT IS BUILT</div>
+        <h2>复杂来自加法，<br/>可信来自减法。</h2>
+        <p class="lead" style="font-size:17px;">先把轮毂母体、一片主叶片、一片分流叶片各自做成合法实体，再用同一套参数扩展到全周、逐一融合。图中悬浮仅为看清构造层次。</p>
+        <div class="part-list">
+          <div class="part"><div class="pn">01</div><div><h3>轮毂母体 <span>HUB PRECURSOR</span></h3><p>冻结 (r,z) 多边形绕 +Z 回转；Ø12.0 mm 通孔贯穿，前后孔口 0.6×45° 与后盘外缘 0.5×45° 倒角直接进入母体轮廓。</p></div></div>
+        <div class="part"><div class="pn">02</div><div><h3>主叶片 × 7 <span>FULL-LENGTH MAIN</span></h3><p>从 m=0 到 1 的三元扭曲中面；厚度由 tmax(u) 与沿 ξ 的 PCHIP 分布定义，正圆边前缘 / 尾缘，0.30 mm 根部法向延伸保证融合穿透。</p></div></div>
+          <div class="part"><div class="pn">03</div><div><h3>分流叶片 × 7 <span>HALF-PITCH SPLITTER</span></h3><p>由同一中面旋转 +360°/14°、仅取 m=0.42→1，厚度乘以 0.9；与 7 片主叶片一同融合进同一个轮毂单体。</p></div></div>
+        </div>
+        <p class="notice-line"><strong>不是装配体：</strong>三个对象不是可拆换的零件；最终交付只有一个连通的半开式整体叶轮。0.8 mm 叶根圆角按冻结回退规则省略，详见报告。</p>
+      </div>
+    </div>
+    <div class="detail-band" role="img" aria-label="VORTEX-70 进气端叶片与中心通孔的宏观棚拍特写">
+      <img src="assets/render_detail.png" alt="">
+      <div class="detail-overlay"><div class="en">04 / MACRO · INLET ARRAY</div><h3>把视线放到叶尖和前缘。</h3><p>钛合金微喷砂质感、圆边厚度与 14 片叶片的阵列关系，全部来自同一最终基线几何。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section ink" id="checks">
+  <div class="wrap">
+    <div class="eyebrow">04&nbsp;&nbsp;/&nbsp;&nbsp;ENGINEERING SCREENING</div>
+    <div class="checks-header">
+      <div><h2>13 项通过，1 项要追问。</h2><p class="lead" style="margin-top:16px;font-size:17px;">判定来自 <span class="mono" style="font-size:.8em;color:#a9d7e3;">metrics.json → checks</span>：值、限值、单位、公式与假设逐项可追溯，没有预设全绿。</p></div>
+      <div class="checks-count" id="checks-count">13 PASS / 1 ATTENTION / 14 CHECKS</div>
+    </div>
+    <div class="attention-banner"><div class="mark">ATTENTION&nbsp;&nbsp;/&nbsp;&nbsp;UNIQUE GAP</div><p><b>闭合成目标压比 1.90 所需的隐含总-总效率（筛算）（aero.eta_implied_at_target_PR）</b>：在 35° 后弯与 Stanitz 滑移下，闭合成目标压比 1.90 所需的总-总效率为 <b>0.686</b>，低于 0.78 的设计目标。若带入 0.78 假设，同一闭合筛算给出 PR = 2.056；这两句话必须一起读。</p></div>
+    <div class="checks-wrap">
+      <table class="checks-table" aria-label="VORTEX-70 工程筛算检查表">
+        <thead><tr><th>ID</th><th>项目 / 方法与假设</th><th style="text-align:right;">值</th><th style="text-align:right;">限值 / 目标</th><th>判定</th></tr></thead>
+        <tbody id="checks-body"><tr data-group="geometry"><td class="check-id"><span class="group-dot pass"></span><span>geom.tip_radius</span></td><td class="check-desc">最终 B-rep 网格最大半径 = 叶尖半径<small>max(sqrt(x²+y²)) over vertices of final B-rep tessellation (0.022 mm linear / 0.13 rad angular)</small></td><td class="check-val">37.50<span>mm</span></td><td class="check-lim">37.44 … 37.56</td><td><span class="status pass">PASS</span></td></tr><tr data-group="geometry"><td class="check-id"><span class="group-dot pass"></span><span>geom.outlet_radius</span></td><td class="check-desc">出口尾缘叶尖半径<small>max radial coordinate of final mesh vertices at outlet tip band r≥37.44 mm, 8.5≤z≤9.5 mm</small></td><td class="check-val">37.47<span>mm</span></td><td class="check-lim">37.44 … 37.56</td><td><span class="status pass">PASS</span></td></tr><tr data-group="geometry"><td class="check-id"><span class="group-dot pass"></span><span>geom.outlet_blade_height</span></td><td class="check-desc">出口叶片高度（叶尖外缘 z − 轮毂出口 z）<small>Final mesh z max at outlet tip (r≈37.5 mm, z≈9 mm) minus hub outer-rim top z (r≈37.5 mm, z≈3 mm); consistent with frozen hub/geometry sampling</small></td><td class="check-val">6.000<span>mm</span></td><td class="check-lim">5.94 … 6.06</td><td><span class="status pass">PASS</span></td></tr><tr data-group="geometry"><td class="check-id"><span class="group-dot pass"></span><span>geom.bore_diameter</span></td><td class="check-desc">中心通孔直径（STEP 圆柱面半径×2）<small>Minimum Z-axis cylindrical face radius in re-imported final B-rep; through-bore remains open at both ends</small></td><td class="check-val">12.00<span>mm</span></td><td class="check-lim">11.98 … 12.02</td><td><span class="status pass">PASS</span></td></tr><tr data-group="geometry"><td class="check-id"><span class="group-dot pass"></span><span>geom.blade_count</span></td><td class="check-desc">最终实体在 r=37.0 mm、z=6.0 mm 圆周探针上计得的叶片瓣数<small>Final B-rep tessellation sectioned by plane z=6.0 mm; projected polylines intersected with circle r=37.0 mm; 28 crossings form 14 closed material intervals. Build records 7 main + 7 splitter solids fused.</small></td><td class="check-val">14<span>count</span></td><td class="check-lim">= 14</td><td><span class="status pass">PASS</span></td></tr><tr data-group="geometry"><td class="check-id"><span class="group-dot pass"></span><span>geom.main_blade_count</span></td><td class="check-desc">主叶片数（参数化构造与融合工具体计数）<small>Seven main blade solids generated from the frozen full-length camber and each fused into the hub; the final planar-section / circle-crossing probe independently confirms 14 blade lobes total.</small></td><td class="check-val">7<span>count</span></td><td class="check-lim">= 7</td><td><span class="status pass">PASS</span></td></tr><tr data-group="geometry"><td class="check-id"><span class="group-dot pass"></span><span>geom.splitter_count</span></td><td class="check-desc">分流叶片数（m≥0.42，半节距，0.9 厚度）<small>Seven splitter solids generated for m∈[0.42,1], shifted +360/14 deg, thickness×0.9, each fused; the final planar-section / circle-crossing probe confirms 14 lobes.</small></td><td class="check-val">7<span>count</span></td><td class="check-lim">= 7</td><td><span class="status pass">PASS</span></td></tr><tr data-group="geometry"><td class="check-id"><span class="group-dot pass"></span><span>geom.min_normal_blade_thickness</span></td><td class="check-desc">沿叶高最小法向叶片厚度估计（最终实体网格射线法）<small>IntCurvesFace-equivalent via trimesh RayMeshIntersector on the final B-rep tessellation; samples at 14 span stations and ~30 streamwise locations for each blade population; N from frozen camber surface; entry-to-exit distance along −N.; 714 valid rays; nominal minimum 0.3168 mm at splitter tip trailing edge</small></td><td class="check-val">0.377<span>mm</span></td><td class="check-lim">&gt;= 0.3</td><td><span class="status pass">PASS</span></td></tr><tr data-group="aero_1d"><td class="check-id"><span class="group-dot pass"></span><span>aero.U2</span></td><td class="check-desc">叶尖圆周速度 U2<small>U2 = (2πN/60)·R2；R2=37.5 mm（冻结输入）</small></td><td class="check-val">333.8<span>m/s</span></td><td class="check-lim">&lt;= 380</td><td><span class="status pass">PASS</span></td></tr><tr data-group="aero_1d"><td class="check-id"><span class="group-dot pass"></span><span>aero.Mrel_shroud_inlet</span></td><td class="check-desc">进口叶尖相对马赫数（无预旋）<small>W1s=sqrt(Cm1²+U1s²)；Mrel=W1s/sqrt(γ·R·T1)</small></td><td class="check-val">0.618<span></span></td><td class="check-lim">&lt;= 0.8</td><td><span class="status pass">PASS</span></td></tr><tr data-group="aero_1d"><td class="check-id"><span class="group-dot pass"></span><span>aero.PR_predicted</span></td><td class="check-desc">在 η_is=0.78 假设下的 1D 筛算压比（非 CFD）<small>η_is=0.78 设计假设；T02=T01+U2Cθ2/cp；PR=[1+η_is(T02/T01−1)]^(γ/(γ−1))；出口子午速度由连续方程闭合</small></td><td class="check-val">2.056<span></span></td><td class="check-lim">&gt;= 1.9</td><td><span class="status pass">PASS</span></td></tr><tr data-group="aero_1d"><td class="check-id"><span class="group-dot attention"></span><span>aero.eta_implied_at_target_PR</span></td><td class="check-desc">闭合成目标压比 1.90 所需的隐含总-总效率（筛算）<small>η_implied = Δh0,is(PR=1.90) / (U2·Cθ2,slip)；Cθ2 来自滑移-连续闭合；仅表示恒转速/流量点的工作平衡，不是效率预测模型</small></td><td class="check-val">0.686<span></span></td><td class="check-lim">&gt;= 0.78</td><td><span class="status attention">ATTENTION</span></td></tr><tr data-group="structural_screening"><td class="check-id"><span class="group-dot pass"></span><span>struct.disc_bore_hoop</span></td><td class="check-desc">带中心孔等厚旋转圆盘孔边周向应力（解析筛算）<small>σ_θ(ri)=(3+ν)/4·ρ·ω²·[ro²+(1−ν)/(3+ν)·ri²]；ro=37.5 mm，ri=6.0 mm，ρ=4430 kg/m³，ν=0.34，n=85,000 rpm；自由边、等厚、无叶片、无孔边应力集中</small></td><td class="check-val">414.2<span>MPa</span></td><td class="check-lim">&lt;= 587</td><td><span class="status pass">PASS</span></td></tr><tr data-group="structural_screening"><td class="check-id"><span class="group-dot pass"></span><span>struct.sf_vs_yield</span></td><td class="check-desc">等厚圆盘孔边周向应力对 Rp0.2 的筛算安全系数<small>SF=Rp0.2/σ_θ(ri)=880 MPa/σ_θ(ri)；要求 ≥1.5；仅为解析筛算，不是 FEA 或强度认证</small></td><td class="check-val">2.124<span></span></td><td class="check-lim">&gt;= 1.5</td><td><span class="status pass">PASS</span></td></tr></tbody>
+      </table>
+    </div>
+    <div class="checks-foot"><span>数值格式化保留合理有效位；完整精度与全部说明见 JSON。点击下载：<a href="downloads/metrics.json">metrics.json</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="downloads/VORTEX-70_engineering_report.md">工程报告</a></span><span>1D / 解析筛算 — 非 CFD、非 FEA、非强度认证</span></div>
+  </div>
+</section>
+
+<section class="section dark2" id="method">
+  <div class="wrap">
+    <div class="eyebrow">05&nbsp;&nbsp;/&nbsp;&nbsp;METHOD &amp; LIMITS</div>
+    <h2>一维给方向，<br/>解析给底线。<span class="dim">别把筛算当验证。</span></h2>
+    <p class="lead">VORTEX-70 是一份前期设计评审基线。它的诚实来自明确区分：哪些是冻结目标、哪些是带入的假设、哪些是代码算出的筛算值、哪些根本没算。</p>
+    <div class="method-grid">
+      <div class="method"><div class="mn">01 / AERO · 1D ONLY</div><h3>Euler + Stanitz + 连续闭合</h3><p>U₂ = 333.8 m/s；进口相对马赫数 0.618。Stanitz σ = 0.8586（Z=14），在 <strong>η_is=0.78 的假设</strong> 下与出口静状态、环形面积连续方程耦合，得到 Cm₂ = 33.4 m/s、φ₂ = 0.100。这不是 CFD，0.78 不是验证结果。</p></div>
+      <div class="method"><div class="mn">02 / STRUCTURE · ANALYTICAL</div><h3>等厚自由圆盘孔边应力</h3><p>σ<sub>θ</sub>(r<sub>i</sub>) = (3+ν)/4·ρ·ω²·[r<sub>o</sub>²+(1−ν)/(3+ν)·r<sub>i</sub>²] 给出 <strong>414.2 MPa</strong>，对 Rp0.2 的筛算 SF = <strong>2.12</strong>。它不含叶片载荷、轮毂加厚、孔边应力集中、热 / 陀螺载荷与疲劳，不是 FEA。</p></div>
+      <div class="method"><div class="mn">03 / GEOMETRY · TRUE NORMAL OFFSET</div><h3>法向偏置，叶高包络保形</h3><p>叶片厚度沿中曲面真实单位法向 N 偏置（S± = C ± (t/2)N）；每个叶高截面整体做小幅径向/轴向包络保形平移（主叶片最大 0.324 mm / 0.066 mm），不改变法向厚度。最终 B-rep 网格射线实测最小法向壁厚 <strong>0.377 mm</strong>；0.8 mm 叶根圆角被省略。</p></div>
+    </div>
+    <div class="limit-panel">
+      <div><div class="lt">HONEST LIMITS&nbsp;&nbsp;/&nbsp;&nbsp;必须保留的话</div><h3>能评审，<br/>但不是放行。</h3></div>
+      <ul class="limit-list">
+        <li><strong>无 CFD / FEA / 试验：</strong>没有 RANS 性能图、没有三维叶根应力、没有转子动力学或 LCF/HCF 结论。下一阶段应优先解释 0.686 与 0.78 之间的工作平衡差。</li>
+        <li><strong>几何边界：</strong>0.30 mm 叶尖运行间隙与机匣不建模；0.8 mm 叶根圆角省略；叶片厚度为真实法向偏置，叶高截面仅做整体包络平移。</li>
+        <li><strong>参考值只做 sanity check：</strong>素材参考的 φ₂ / Cm₂ 与本包耦合 1D 闭合差约 13.3%；已核对单位 / 公式 / β 定义，并如实记录，没有向参考值调参。</li>
+        <li><strong>非制造认证：</strong>五轴铣削、增材与动平衡只作定性关注；本包不宣称可直接制造、通过认证或达到生产放行。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section downloads-section" id="downloads">
+  <div class="wrap">
+    <div class="dl-grid">
+      <div>
+        <div class="eyebrow">06&nbsp;&nbsp;/&nbsp;&nbsp;TAKE IT WITH YOU</div>
+        <h2>把审阅带到下一张桌子。</h2>
+        <p class="lead" style="font-size:17px;">所有下载均为本地副本，离线可用。权威几何以 STEP 为准；报告与评审册中的数字均由同一份 <span class="mono" style="font-size:.8em;color:#9ed9e5;">metrics.json</span> 生成。</p>
+        <div class="dl-list" style="margin-top:32px;">
+          <a class="dl-row" href="downloads/VORTEX-70_design_review.pdf" target="_blank" rel="noopener"><span class="dn">01</span><span class="dt">VORTEX-70_design_review.pdf<span>设计评审册 · A4 横向 10 页 · 中文</span></span><span class="da">↗</span></a>
+          <a class="dl-row" href="downloads/VORTEX-70_baseline.step" download><span class="dn">02</span><span class="dt">VORTEX-70_baseline.step<span>权威 CAD · AP214 · 单一有效封闭 B-rep 实体</span></span><span class="da">↓</span></a>
+          <a class="dl-row" href="downloads/VORTEX-70_baseline.stl" download><span class="dn">03</span><span class="dt">VORTEX-70_baseline.stl<span>STL 网格 · 与 GLB 同源、同公差</span></span><span class="da">↓</span></a>
+          <a class="dl-row" href="downloads/VORTEX-70_baseline.glb" download><span class="dn">04</span><span class="dt">VORTEX-70_baseline.glb<span>带 PBR 材质的交互模型 · 离线网页同款</span></span><span class="da">↓</span></a>
+          <a class="dl-row" href="downloads/VORTEX-70_geometry_definition.pdf" target="_blank" rel="noopener"><span class="dn">05</span><span class="dt">VORTEX-70_geometry_definition.pdf<span>A3 矢量定义图 · 子午剖面 + 叶片定义（β / θ / 厚度）</span></span><span class="da">↗</span></a>
+          <a class="dl-row" href="downloads/metrics.json" download><span class="dn">06</span><span class="dt">metrics.json<span>全部实测、筛算、检查、测试与文件清单 · 机器可读</span></span><span class="da">↓</span></a>
+          <a class="dl-row" href="downloads/VORTEX-70_engineering_report.md" download><span class="dn">07</span><span class="dt">VORTEX-70_engineering_report.md<span>中文工程报告 · 公式、假设、局限与文件索引</span></span><span class="da">↓</span></a>
+          <a class="dl-row" href="downloads/VORTEX-70_01_meridional_definition.svg" download><span class="dn">08</span><span class="dt">VORTEX-70_01_meridional_definition.svg<span>子午剖面 / 轴面定义图 · A3 矢量源</span></span><span class="da">↓</span></a>
+          <a class="dl-row" href="downloads/VORTEX-70_02_blade_definition.svg" download><span class="dn">09</span><span class="dt">VORTEX-70_02_blade_definition.svg<span>叶片定义图 · A3 矢量源</span></span><span class="da">↓</span></a>
+        </div>
+        <p class="dl-note">运行 `python -m http.server 8000 -d web` 后即可本地离线预览；本页面不加载 CDN、外部字体、外部脚本或图片。素材包 design_inputs.json 为冻结只读输入；全部模型、图纸、渲染与网页由代码从零生成。</p>
+      </div>
+      <figure class="dl-art" style="margin:0;"><img src="assets/render_poster.png" alt="VORTEX-70 竖版发布海报：钛合金叶轮与关键实测数字"><figcaption>06 / RELEASE POSTER · 截图与下载同源</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="footer-in">
+    <div><div class="fb">VORTEX-70&nbsp;&nbsp;/&nbsp;&nbsp;BASELINE B1&nbsp;&nbsp;/&nbsp;&nbsp;2026-12-21</div><div style="margin-top:5px;">概念设计 · 非生产放行 · 1D / 解析筛算非 CFD / 非 FEA</div></div>
+    <div class="rest">ORIGINAL GENERATED GEOMETRY, DRAWINGS, VISUALS &amp; WEB<br>NO EXTERNAL MODELS / IMAGES / TEXTURES / FONTS / CDN</div>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
