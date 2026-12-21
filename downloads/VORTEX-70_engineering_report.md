@@ -203,19 +203,19 @@
 
 - 主重建命令：`python build.py`（从冻结输入读取，生成 CAD、指标、图纸、渲染、评审册、网页与 README）。在空输出目录/全新副本中会从零生成；已有已验证中间产物时自动复用 CAD 与原始渲染以加速，并重建指标、文档、网页、测试与清单；`python build.py --from-scratch` 可强制全量重算。默认会运行测试并在最终文档中写入真实结果。
 - 测试命令：`python -m pytest -q`（JUnit 摘要写至 `out/test_results.xml`，并汇总到 `metrics.tests`）。
-- **本次测试摘要：**`12 passed, 0 failed, 0 skipped`，耗时 23.14 s；命令 `python -m pytest -q`。
+- **本次测试摘要：**`12 passed, 0 failed, 0 skipped`，耗时 23.00 s；命令 `python -m pytest -q`。
   - `tests.test_artifacts::test_all_p0_artifacts_exist_and_are_nonempty` — passed（0.00 s）
   - `tests.test_artifacts::test_renders_are_rgb_and_large_enough` — passed（0.01 s）
-  - `tests.test_artifacts::test_review_and_drawing_pdfs` — passed（0.17 s）
+  - `tests.test_artifacts::test_review_and_drawing_pdfs` — passed（0.12 s）
   - `tests.test_artifacts::test_metrics_shape_and_required_sections` — passed（0.00 s）
   - `tests.test_artifacts::test_web_is_offline_and_measured` — passed（0.01 s）
   - `tests.test_artifacts::test_source_has_no_placeholder_core_stubs` — passed（0.00 s）
-  - `tests.test_cad_quality::test_final_brep_is_one_valid_closed_solid_with_bore_and_14_blades` — passed（4.69 s）
-  - `tests.test_cad_quality::test_step_roundtrip_volume_and_bbox_agree` — passed（4.08 s）
-  - `tests.test_cad_quality::test_stl_and_glb_match_final_brep_mass_properties` — passed（4.20 s）
+  - `tests.test_cad_quality::test_final_brep_is_one_valid_closed_solid_with_bore_and_14_blades` — passed（4.57 s）
+  - `tests.test_cad_quality::test_step_roundtrip_volume_and_bbox_agree` — passed（4.16 s）
+  - `tests.test_cad_quality::test_stl_and_glb_match_final_brep_mass_properties` — passed（4.16 s）
   - `tests.test_engineering::test_1d_and_rotating_disc_hand_calculations` — passed（0.00 s）
   - `tests.test_engineering::test_one_d_additional_physics_and_limit_logic` — passed（0.00 s）
-  - `tests.test_engineering::test_thickness_perturbation_10pct_regenerates_parameterised_blade` — passed（8.46 s）
+  - `tests.test_engineering::test_thickness_perturbation_10pct_regenerates_parameterised_blade` — passed（8.50 s）
 - 文档最终化后的产物快速复核：`4 passed, 0 failed`。
 - 运行环境：Python 3.12.10；Windows-11-10.0.26300-SP0；CadQuery/OCP、SciPy、NumPy、trimesh、ReportLab、PyMuPDF、Playwright、Blender Cycles 等版本见 `requirements.txt` 与 `out/build.log`。
 - 离线网页可由 `python -m http.server 8000 -d web` 预览，不引用 CDN 或外链字体 / 脚本 / 图片。`build.py` 用无头 Chromium 在 1440×900 与 390×844 实测并保存截图到 `out/web_screenshots/`。

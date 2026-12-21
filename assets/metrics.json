@@ -8,7 +8,7 @@
     "python": "3.12.10",
     "platform": "Windows-11-10.0.26300-SP0",
     "script": "build.py",
-    "timestamp_local": "2026-12-21T22:07:06+0800"
+    "timestamp_local": "2026-12-21T22:51:05+0800"
   },
   "inputs_snapshot": {
     "schema": "vortex70.design_inputs.v1",
@@ -9570,8 +9570,8 @@
     "failed": 0,
     "skipped": 0,
     "tests": 12,
-    "duration_s": 23.135,
-    "summary": "12 passed, 0 failed, 0 skipped in 23.14s",
+    "duration_s": 22.997,
+    "summary": "12 passed, 0 failed, 0 skipped in 23.00s",
     "junit_xml": "out/test_results.xml",
     "cases": [
       {
@@ -9587,7 +9587,7 @@
       {
         "name": "tests.test_artifacts::test_review_and_drawing_pdfs",
         "status": "passed",
-        "time_s": 0.17
+        "time_s": 0.12
       },
       {
         "name": "tests.test_artifacts::test_metrics_shape_and_required_sections",
@@ -9597,7 +9597,7 @@
       {
         "name": "tests.test_artifacts::test_web_is_offline_and_measured",
         "status": "passed",
-        "time_s": 0.006
+        "time_s": 0.01
       },
       {
         "name": "tests.test_artifacts::test_source_has_no_placeholder_core_stubs",
@@ -9607,17 +9607,17 @@
       {
         "name": "tests.test_cad_quality::test_final_brep_is_one_valid_closed_solid_with_bore_and_14_blades",
         "status": "passed",
-        "time_s": 4.688
+        "time_s": 4.567
       },
       {
         "name": "tests.test_cad_quality::test_step_roundtrip_volume_and_bbox_agree",
         "status": "passed",
-        "time_s": 4.081
+        "time_s": 4.156
       },
       {
         "name": "tests.test_cad_quality::test_stl_and_glb_match_final_brep_mass_properties",
         "status": "passed",
-        "time_s": 4.202
+        "time_s": 4.164
       },
       {
         "name": "tests.test_engineering::test_1d_and_rotating_disc_hand_calculations",
@@ -9632,19 +9632,19 @@
       {
         "name": "tests.test_engineering::test_thickness_perturbation_10pct_regenerates_parameterised_blade",
         "status": "passed",
-        "time_s": 8.457
+        "time_s": 8.497
       }
     ],
     "returncode": 0,
-    "wall_seconds": 23.930180311203003,
-    "console_tail": "<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n----- generated xml file: D:\\project\\model_test\\cad\\out\\test_results.xml ------\n12 passed, 5 warnings in 23.14s\n\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute",
+    "wall_seconds": 23.657623767852783,
+    "console_tail": "<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n----- generated xml file: D:\\project\\model_test\\cad\\out\\test_results.xml ------\n12 passed, 5 warnings in 23.00s\n\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute",
     "artifact_recheck": {
       "status": "passed",
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "duration_s": 0.207,
-      "summary": "4 passed, 0 failed, 0 skipped in 0.21s",
+      "duration_s": 0.228,
+      "summary": "4 passed, 0 failed, 0 skipped in 0.23s",
       "command": "python -m pytest -q"
     }
   },
@@ -9668,7 +9668,7 @@
         "path": "README.md",
         "exists": true,
         "bytes": 8464,
-        "sha256": "660cfba3c682c88b4431e093259041dc66c54f6b346b9afe6eea930fc936b558"
+        "sha256": "80a715055a61cbdb7677fe3a42de05da8c4caf87664e99de0a83631a7f7ebb46"
       },
       {
         "path": "out/cad/VORTEX-70_baseline.step",
@@ -9691,13 +9691,13 @@
       {
         "path": "out/metrics.json",
         "exists": true,
-        "bytes": 292975
+        "bytes": 292016
       },
       {
         "path": "out/docs/VORTEX-70_engineering_report.md",
         "exists": true,
         "bytes": 25503,
-        "sha256": "cca601c7a5fde171574c46270f6a788f0d132f95d890d6d3b18736a7439d9863"
+        "sha256": "e0f902ff2a799fc3e0b66e865b96c7a94ba0f493a33c4f845a6ba5786a89fc1b"
       },
       {
         "path": "out/drawings/VORTEX-70_01_meridional_definition.svg",
@@ -9715,13 +9715,13 @@
         "path": "out/drawings/VORTEX-70_geometry_definition.pdf",
         "exists": true,
         "bytes": 468448,
-        "sha256": "564f481abbf12e6b458c0fc2d69042589dec98337664a42b9cbdd96bfa3d8deb"
+        "sha256": "f430476fe4258f8cb6d787a32874b1c45376253f0bc4513ba56ea9403c81c583"
       },
       {
         "path": "out/VORTEX-70_design_review.pdf",
         "exists": true,
-        "bytes": 20742999,
-        "sha256": "17542843d3b0126ce7cbbc9635f229db99ef5590ede06da907268f1852ec04bb"
+        "bytes": 20742998,
+        "sha256": "50829038fece64cde0b71889092f525e9956e3d7099ab55190cee10eb15abeee"
       },
       {
         "path": "out/renders/01_hero.png",
@@ -9762,8 +9762,8 @@
       {
         "path": "web/index.html",
         "exists": true,
-        "bytes": 30953,
-        "sha256": "988ad59d981409129b9fe6e85de766a43f528a85078db6a2314b866f42e07fad"
+        "bytes": 30935,
+        "sha256": "2b2c01ca737825c1a2f5afbfaf736257efb5488982611d9bd016e3215f9e88e0"
       },
       {
         "path": "web/style.css",
@@ -9780,44 +9780,44 @@
       {
         "path": "web/assets/metrics.json",
         "exists": true,
-        "bytes": 292975,
-        "sha256": "53e149724de086c32f1be3dd147199f812eb3980ff15786280338d7a0e90ffd9"
+        "bytes": 292016,
+        "sha256": "d3325b309b75a743a3092bfd8cbb6b477971318eabd9805ab69356bc0750d3b7"
       },
       {
         "path": "web/assets/VORTEX-70_baseline.glb",
         "exists": true,
-        "bytes": 24715012,
-        "sha256": "6cc18043d0d34ce48ecd0554312eca1cb0f983a6f7030210502a90c703dac1cb"
+        "bytes": 3516452,
+        "sha256": "ad03a1710249ecc620206ecbe5917ec43e88fdc7b84d616a81cbb3dc88503e92"
       },
       {
         "path": "web/assets/hero_render.png",
         "exists": true,
-        "bytes": 4193970,
-        "sha256": "3eac32239f4da0a0703059c5b3b910f282a5fd3b9ac1bd8e36df051eea72abdf"
+        "bytes": 1426261,
+        "sha256": "a81a852e1101400f95bfb33e0411c3545defc28d44ca20bbec44648218ade7df"
       },
       {
         "path": "out/web_screenshots/desktop_1440x900.png",
         "exists": true,
-        "bytes": 989828,
-        "sha256": "52440dd1f4e64c339779058aaa569dfb235cb15591bfa896e2eb70a0afd22a95"
+        "bytes": 847590,
+        "sha256": "19518652e5c6073af1c613684d98d4ef7abc4a17caa46ea0ae0d6cf33d5ffe05"
       },
       {
         "path": "out/web_screenshots/mobile_390x844.png",
         "exists": true,
-        "bytes": 261943,
-        "sha256": "96ce4d48d9fa76ae421626c52e868df74133f36f7bb1add45796dcf47b6b0da7"
+        "bytes": 248193,
+        "sha256": "08e8ab3d2a10b212d767c0dbac6cdc17532921d05ce71ded54ade16b63085970"
       },
       {
         "path": "out/web_screenshots/web_check.json",
         "exists": true,
-        "bytes": 3013,
-        "sha256": "61fb47e999b86ec0b130a7d10ba8d29b398bef042353a0d3c03a51bc26310859"
+        "bytes": 3011,
+        "sha256": "85fb2b42f12479cc360e6ce34f4b57fd3cdb86b29ec1cfd00d6c68ae90aea81f"
       },
       {
         "path": "out/test_results.xml",
         "exists": true,
         "bytes": 1567,
-        "sha256": "45cafaee00babf81d470665234127f4f59b1983237bf60389f8505a95870b832"
+        "sha256": "358782831f9c9dca53887480e8bee4ce6b0b6046d6f212caa4b2d2949c1c2ee9"
       },
       {
         "path": "out/test_console.log",
@@ -9827,53 +9827,14 @@
       {
         "path": "out/build.log",
         "exists": true,
-        "bytes": 34509
+        "bytes": 1835
       }
     ],
     "all_p0_present": true
   },
   "visuals": {
     "raw_render": {
-      "hero": {
-        "scene": "hero",
-        "seconds": 89.24440288543701,
-        "bytes": 4193970,
-        "width": 2560,
-        "height": 1600,
-        "samples": 72
-      },
-      "cutaway": {
-        "scene": "cutaway",
-        "seconds": 98.97377014160156,
-        "bytes": 3927715,
-        "width": 2560,
-        "height": 1600,
-        "samples": 72
-      },
-      "anatomy": {
-        "scene": "anatomy",
-        "seconds": 74.57719659805298,
-        "bytes": 3550113,
-        "width": 2560,
-        "height": 1600,
-        "samples": 72
-      },
-      "detail": {
-        "scene": "detail",
-        "seconds": 176.80372023582458,
-        "bytes": 4054710,
-        "width": 2560,
-        "height": 1600,
-        "samples": 88
-      },
-      "poster": {
-        "scene": "poster",
-        "seconds": 121.07729840278625,
-        "bytes": 5011789,
-        "width": 1800,
-        "height": 2880,
-        "samples": 72
-      }
+      "reused": true
     },
     "final": {
       "01_hero.png": {
@@ -9916,7 +9877,7 @@
     "engine": "Blender 4.2.3 LTS Cycles CPU, OIDN denoise, AgX; typography overlays Pillow; blade map matplotlib"
   },
   "web": {
-    "url_served": "http://127.0.0.1:53254/index.html",
+    "url_served": "http://127.0.0.1:50335/index.html",
     "offline_assets_only": true,
     "passed": true,
     "notes": "Headless Chromium with SwiftShader WebGL. No external network requests were permitted by the test harness. Screenshots are real viewport captures.",
@@ -9939,7 +9900,7 @@
             "ready": true,
             "loaded": true,
             "error": null,
-            "triangles": 1373002,
+            "triangles": 195306,
             "wireframe": false
           },
           "checksRows": 14,
@@ -9980,7 +9941,7 @@
             "ready": true,
             "loaded": true,
             "error": null,
-            "triangles": 1373002,
+            "triangles": 195306,
             "wireframe": false
           },
           "checksRows": 14,
@@ -10073,7 +10034,7 @@
   "review_pdf": {
     "path": "D:\\project\\model_test\\cad\\out\\VORTEX-70_design_review.pdf",
     "pages": 10,
-    "bytes": 20742999,
+    "bytes": 20742998,
     "page_details": [
       {
         "page": 1,
