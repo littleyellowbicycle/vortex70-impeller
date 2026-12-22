@@ -8,7 +8,7 @@
     "python": "3.12.10",
     "platform": "Windows-11-10.0.26300-SP0",
     "script": "build.py",
-    "timestamp_local": "2026-12-22T10:49:02+0800"
+    "timestamp_local": "2026-12-22T10:56:07+0800"
   },
   "inputs_snapshot": {
     "schema": "vortex70.design_inputs.v1",
@@ -9190,81 +9190,81 @@
     "failed": 0,
     "skipped": 0,
     "tests": 12,
-    "duration_s": 12.053,
-    "summary": "12 passed, 0 failed, 0 skipped in 12.05s",
+    "duration_s": 27.453,
+    "summary": "12 passed, 0 failed, 0 skipped in 27.45s",
     "junit_xml": "out/test_results.xml",
     "cases": [
       {
         "name": "tests.test_artifacts::test_all_p0_artifacts_exist_and_are_nonempty",
         "status": "passed",
-        "time_s": 0.001
+        "time_s": 0.004
       },
       {
         "name": "tests.test_artifacts::test_renders_are_rgb_and_large_enough",
         "status": "passed",
-        "time_s": 0.009
+        "time_s": 0.016
       },
       {
         "name": "tests.test_artifacts::test_review_and_drawing_pdfs",
         "status": "passed",
-        "time_s": 0.129
+        "time_s": 0.26
       },
       {
         "name": "tests.test_artifacts::test_metrics_shape_and_required_sections",
         "status": "passed",
-        "time_s": 0.001
+        "time_s": 0.002
       },
       {
         "name": "tests.test_artifacts::test_web_is_offline_and_measured",
         "status": "passed",
-        "time_s": 0.011
+        "time_s": 0.021
       },
       {
         "name": "tests.test_artifacts::test_source_has_no_placeholder_core_stubs",
         "status": "passed",
-        "time_s": 0.003
+        "time_s": 0.021
       },
       {
         "name": "tests.test_cad_quality::test_final_brep_is_one_valid_closed_solid_with_bore_and_9_blades",
         "status": "passed",
-        "time_s": 3.073
+        "time_s": 7.005
       },
       {
         "name": "tests.test_cad_quality::test_step_roundtrip_volume_and_bbox_agree",
         "status": "passed",
-        "time_s": 2.805
+        "time_s": 6.614
       },
       {
         "name": "tests.test_cad_quality::test_stl_and_glb_match_final_brep_mass_properties",
         "status": "passed",
-        "time_s": 1.317
+        "time_s": 2.577
       },
       {
         "name": "tests.test_engineering::test_1d_and_rotating_disc_hand_calculations",
         "status": "passed",
-        "time_s": 0.0
+        "time_s": 0.001
       },
       {
         "name": "tests.test_engineering::test_one_d_additional_physics_and_limit_logic",
         "status": "passed",
-        "time_s": 0.0
+        "time_s": 0.001
       },
       {
         "name": "tests.test_engineering::test_thickness_perturbation_10pct_regenerates_parameterised_blade",
         "status": "passed",
-        "time_s": 3.034
+        "time_s": 7.437
       }
     ],
     "returncode": 0,
-    "wall_seconds": 12.815888404846191,
-    "console_tail": "<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n----- generated xml file: D:\\project\\model_test\\cad\\out\\test_results.xml ------\n12 passed, 5 warnings in 12.05s\n\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute",
+    "wall_seconds": 29.1090145111084,
+    "console_tail": "<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n----- generated xml file: D:\\project\\model_test\\cad\\out\\test_results.xml ------\n12 passed, 5 warnings in 27.45s\n\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute",
     "artifact_recheck": {
       "status": "passed",
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "duration_s": 0.22,
-      "summary": "4 passed, 0 failed, 0 skipped in 0.22s",
+      "duration_s": 0.416,
+      "summary": "4 passed, 0 failed, 0 skipped in 0.42s",
       "command": "python -m pytest -q"
     }
   },
@@ -9288,7 +9288,7 @@
         "path": "README.md",
         "exists": true,
         "bytes": 8590,
-        "sha256": "bc0b7879dbff88db5d98171233c936c1b46e84b93ac178a42fa0304e50679d37"
+        "sha256": "cc28cce17094c120937f267fe5b3d358d499b92b3aab49942689e8f0f8c112c4"
       },
       {
         "path": "out/cad/VORTEX-70_baseline.step",
@@ -9311,13 +9311,13 @@
       {
         "path": "out/metrics.json",
         "exists": true,
-        "bytes": 273207
+        "bytes": 273821
       },
       {
         "path": "out/docs/VORTEX-70_engineering_report.md",
         "exists": true,
         "bytes": 25027,
-        "sha256": "2fcb87064ebe20e859c855e8d74acab145a6f66bff8048134d74b4fd60a3aca4"
+        "sha256": "5361094346e675c25dd3e365448573730723902b1ca473727f5925390b7c362a"
       },
       {
         "path": "out/drawings/VORTEX-70_01_meridional_definition.svg",
@@ -9335,13 +9335,13 @@
         "path": "out/drawings/VORTEX-70_geometry_definition.pdf",
         "exists": true,
         "bytes": 423544,
-        "sha256": "ef6d420726a24d41050498bbd8d939dbc4bc3314ac488e374ca533ab913488e3"
+        "sha256": "550edf07b22fa93b126aadd9a1564a19cc9881ba3e2b54909f9a7453a7ed5ee2"
       },
       {
         "path": "out/VORTEX-70_design_review.pdf",
         "exists": true,
-        "bytes": 19588641,
-        "sha256": "b42c36f0132a2c4bf3c4c3b3edb85434a35f3a185875eb183efdc1fb11c1f2f0"
+        "bytes": 19589217,
+        "sha256": "a4a1734973d34c7bbfc4e69fc6df087b8e442631d48a92cdb0ae614ae2ae86dd"
       },
       {
         "path": "out/renders/01_hero.png",
@@ -9352,8 +9352,8 @@
       {
         "path": "out/renders/02_cutaway.png",
         "exists": true,
-        "bytes": 2954565,
-        "sha256": "b7474495c546e5d4d08761aad370482dda54290a20e500a918a66177b9d4b960"
+        "bytes": 2955298,
+        "sha256": "3077c95e4b75d64e590511c50b7eac61d9cbf52b2845172ddaf162ae03bdc348"
       },
       {
         "path": "out/renders/03_anatomy.png",
@@ -9400,8 +9400,8 @@
       {
         "path": "web/assets/metrics.json",
         "exists": true,
-        "bytes": 273207,
-        "sha256": "1bdb3755b6187e10834acc6978a3db0286b5922fd5aa153286d179504eecbf1a"
+        "bytes": 273821,
+        "sha256": "7e49d689c4009d87d967a92268321b22d546937cd39dbe40596bc1e90e3fce2c"
       },
       {
         "path": "web/assets/VORTEX-70_baseline.glb",
@@ -9437,7 +9437,7 @@
         "path": "out/test_results.xml",
         "exists": true,
         "bytes": 1566,
-        "sha256": "91560bfd55ccc213e6ba5729444625e33cecd51a42cd1673d0aab34e528d6c3c"
+        "sha256": "47c3f5cc2354613970615fbdd9c4692a50ba711769039949a19010758d28459c"
       },
       {
         "path": "out/test_console.log",
@@ -9447,7 +9447,7 @@
       {
         "path": "out/build.log",
         "exists": true,
-        "bytes": 1835
+        "bytes": 1760
       }
     ],
     "all_p0_present": true
@@ -9467,7 +9467,7 @@
         "width": 2560,
         "height": 1600,
         "mode": "RGB",
-        "bytes": 2954565
+        "bytes": 2955298
       },
       "03_anatomy.png": {
         "width": 2560,
@@ -9499,17 +9499,21 @@
   "web": {
     "url_served": "http://127.0.0.1:60236/index.html",
     "offline_assets_only": true,
-    "passed": true,
-    "notes": "Headless Chromium with SwiftShader WebGL. No external network requests were permitted by the test harness. Screenshots are real viewport captures.",
     "viewports": {
       "desktop_1440x900": {
-        "passed": true,
+        "url": "http://127.0.0.1:60236/index.html",
+        "http_status": 200,
         "viewport": {
           "width": 1440,
           "height": 900,
           "mobile": false,
           "dsf": 1.0
         },
+        "screenshot": "out/web_screenshots/desktop_1440x900.png",
+        "console_errors": [],
+        "page_errors": [],
+        "failed_requests": [],
+        "external_requests": [],
         "dimensions": {
           "innerWidth": 1440,
           "innerHeight": 900,
@@ -9541,16 +9545,24 @@
           "wireframe_toggled": true,
           "view_switch_changed_pose": true,
           "reset_button_present": true
-        }
+        },
+        "frozen_capture": true,
+        "passed": true
       },
       "mobile_390x844": {
-        "passed": true,
+        "url": "http://127.0.0.1:60236/index.html",
+        "http_status": 200,
         "viewport": {
           "width": 390,
           "height": 844,
           "mobile": true,
           "dsf": 1.0
         },
+        "screenshot": "out/web_screenshots/mobile_390x844.png",
+        "console_errors": [],
+        "page_errors": [],
+        "failed_requests": [],
+        "external_requests": [],
         "dimensions": {
           "innerWidth": 390,
           "innerHeight": 844,
@@ -9578,9 +9590,13 @@
         },
         "interaction": {
           "mobile_path": "freeze after load; shared pointer/touch handlers verified by desktop drag/wheel plus mobile layout checks"
-        }
+        },
+        "frozen_capture": true,
+        "passed": true
       }
-    }
+    },
+    "passed": true,
+    "notes": "Headless Chromium with SwiftShader WebGL. No external network requests were permitted by the test harness. Screenshots are real viewport captures."
   },
   "limitations": [
     "Concept design and preliminary screening only; not production release, not certified, not directly manufacturable without detailed design validation.",
@@ -9654,7 +9670,7 @@
   "review_pdf": {
     "path": "D:\\project\\model_test\\cad\\out\\VORTEX-70_design_review.pdf",
     "pages": 10,
-    "bytes": 19588641,
+    "bytes": 19589217,
     "page_details": [
       {
         "page": 1,
