@@ -8,7 +8,7 @@
     "python": "3.12.10",
     "platform": "Windows-11-10.0.26300-SP0",
     "script": "build.py",
-    "timestamp_local": "2026-12-22T10:56:07+0800"
+    "timestamp_local": "2026-12-22T11:20:08+0800"
   },
   "inputs_snapshot": {
     "schema": "vortex70.design_inputs.v1",
@@ -70,7 +70,7 @@
       "tip_clearance_note": "0.30 mm running clearance to the stationary casing is a design note only; the casing is not part of this CAD delivery and clearance is not modelled."
     },
     "baseline_geometry": {
-      "configuration": "semi-open (open-faced) centrifugal impeller; one monolithic part = axisymmetric hub/back disc + 9 full-length main blades in a single row; no splitter blades; no separate shroud part",
+      "configuration": "semi-open (open-faced) centrifugal impeller; one monolithic part = axisymmetric hub/back disc + 9 full-length main blades in a single row; no separate shroud part",
       "flow_path": {
         "tip_radius_R2_mm": 37.5,
         "exit_blade_height_mm": 6.0,
@@ -132,10 +132,8 @@
       },
       "blades": {
         "main_count": 9,
-        "splitter_count": 0,
         "total_count": 9,
-        "angular_layout": "main blade i (i=0..8) occupies camber theta_c(m,u) + i*360/9 deg. Single-row configuration: no splitter blades.",
-        "splitter_leading_edge_m": 0.42,
+        "angular_layout": "blade i (i=0..8) occupies camber theta_c(m,u) + i*360/9 deg; single row of 9 full-length main blades.",
         "camber": {
           "beta_definition": "blade/relative-flow angle measured in the stream-surface tangent plane from the circumferential (tangential) direction toward the meridional direction; 90 deg is purely meridional, 0 deg purely tangential. At exit beta=55 deg from tangential, i.e. 35 deg backsweep from radial.",
           "control_m": [
@@ -176,9 +174,9 @@
             "hub": 87.25100908079085,
             "midspan": 62.222219898965456,
             "shroud": 46.76338478343187,
-            "note": "Approximate reference from tabulated curves with the simplified untwisted beta schedule."
+            "note": "Reference values computed from the tabulated curves with the stated beta schedule."
           },
-          "beta_note": "Simplified untwisted single-row vane schedule (same beta at hub and shroud); exit beta remains 55 deg from tangential (35 deg backsweep from radial), so the 1-D exit triangle is unchanged."
+          "beta_note": "Uniform beta at hub and shroud, increasing smoothly from 45 deg at the inlet to 55 deg at the exit (55 deg from tangential = 35 deg backsweep from radial)."
         },
         "thickness": {
           "measure": "normal thickness to the camber surface. A construction that preserves normal thickness within a few percent is acceptable; state the approximation.",
@@ -234,9 +232,8 @@
             ],
             "note": "positive, rounded leading and trailing edges; do not taper to zero or create singular/degenerate surfaces."
           },
-          "main_blades": "xi = m for m in [0,1]",
-          "splitter_blades": "Not used: splitter_count=0 in the single-row configuration.",
-          "practical_note": "for lofting, a circumferential thickness offset delta_theta = t / (2*r) is a commonly used thin-blade approximation. If used, document the approximation and keep the tip minimum thickness >= 0.30 mm. Ensure the blade is a solid volume, not a zero-thickness surface."
+          "main_blades": "xi = m for m in [0,1] (all 9 blades are full-length main blades)",
+          "practical_note": "Thickness is measured normal to the camber surface. Construct a closed solid blade from two normal-offset surfaces or an equivalent robust method; state any approximation. Do not use a circumferential thickness offset delta_theta = t/(2r) as a shortcut: it creates artificial waviness and does not preserve normal thickness. Ensure the blade is a solid volume, not a zero-thickness surface, and the tip minimum normal thickness is >= 0.30 mm."
         }
       },
       "hub_body": {
@@ -9190,54 +9187,54 @@
     "failed": 0,
     "skipped": 0,
     "tests": 12,
-    "duration_s": 27.453,
-    "summary": "12 passed, 0 failed, 0 skipped in 27.45s",
+    "duration_s": 27.784,
+    "summary": "12 passed, 0 failed, 0 skipped in 27.78s",
     "junit_xml": "out/test_results.xml",
     "cases": [
       {
         "name": "tests.test_artifacts::test_all_p0_artifacts_exist_and_are_nonempty",
         "status": "passed",
-        "time_s": 0.004
+        "time_s": 0.002
       },
       {
         "name": "tests.test_artifacts::test_renders_are_rgb_and_large_enough",
         "status": "passed",
-        "time_s": 0.016
+        "time_s": 0.039
       },
       {
         "name": "tests.test_artifacts::test_review_and_drawing_pdfs",
         "status": "passed",
-        "time_s": 0.26
+        "time_s": 0.457
       },
       {
         "name": "tests.test_artifacts::test_metrics_shape_and_required_sections",
         "status": "passed",
-        "time_s": 0.002
+        "time_s": 0.003
       },
       {
         "name": "tests.test_artifacts::test_web_is_offline_and_measured",
         "status": "passed",
-        "time_s": 0.021
+        "time_s": 0.027
       },
       {
         "name": "tests.test_artifacts::test_source_has_no_placeholder_core_stubs",
         "status": "passed",
-        "time_s": 0.021
+        "time_s": 0.012
       },
       {
         "name": "tests.test_cad_quality::test_final_brep_is_one_valid_closed_solid_with_bore_and_9_blades",
         "status": "passed",
-        "time_s": 7.005
+        "time_s": 6.828
       },
       {
         "name": "tests.test_cad_quality::test_step_roundtrip_volume_and_bbox_agree",
         "status": "passed",
-        "time_s": 6.614
+        "time_s": 6.638
       },
       {
         "name": "tests.test_cad_quality::test_stl_and_glb_match_final_brep_mass_properties",
         "status": "passed",
-        "time_s": 2.577
+        "time_s": 2.536
       },
       {
         "name": "tests.test_engineering::test_1d_and_rotating_disc_hand_calculations",
@@ -9247,24 +9244,24 @@
       {
         "name": "tests.test_engineering::test_one_d_additional_physics_and_limit_logic",
         "status": "passed",
-        "time_s": 0.001
+        "time_s": 0.002
       },
       {
         "name": "tests.test_engineering::test_thickness_perturbation_10pct_regenerates_parameterised_blade",
         "status": "passed",
-        "time_s": 7.437
+        "time_s": 7.702
       }
     ],
     "returncode": 0,
-    "wall_seconds": 29.1090145111084,
-    "console_tail": "<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n----- generated xml file: D:\\project\\model_test\\cad\\out\\test_results.xml ------\n12 passed, 5 warnings in 27.45s\n\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute",
+    "wall_seconds": 28.94908618927002,
+    "console_tail": "<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n----- generated xml file: D:\\project\\model_test\\cad\\out\\test_results.xml ------\n12 passed, 5 warnings in 27.78s\n\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute",
     "artifact_recheck": {
       "status": "passed",
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "duration_s": 0.416,
-      "summary": "4 passed, 0 failed, 0 skipped in 0.42s",
+      "duration_s": 0.403,
+      "summary": "4 passed, 0 failed, 0 skipped in 0.40s",
       "command": "python -m pytest -q"
     }
   },
@@ -9288,7 +9285,7 @@
         "path": "README.md",
         "exists": true,
         "bytes": 8590,
-        "sha256": "cc28cce17094c120937f267fe5b3d358d499b92b3aab49942689e8f0f8c112c4"
+        "sha256": "e7c5e1a341d888e9f75318e8e344ef30fa9cf748ff773c6206fd375c883b3efa"
       },
       {
         "path": "out/cad/VORTEX-70_baseline.step",
@@ -9311,13 +9308,13 @@
       {
         "path": "out/metrics.json",
         "exists": true,
-        "bytes": 273821
+        "bytes": 273809
       },
       {
         "path": "out/docs/VORTEX-70_engineering_report.md",
         "exists": true,
-        "bytes": 25027,
-        "sha256": "5361094346e675c25dd3e365448573730723902b1ca473727f5925390b7c362a"
+        "bytes": 25007,
+        "sha256": "f5c8ecc4e4718640d214a655de1e0f20fc3eb5098f98a202ff9845b57f56aca3"
       },
       {
         "path": "out/drawings/VORTEX-70_01_meridional_definition.svg",
@@ -9335,13 +9332,13 @@
         "path": "out/drawings/VORTEX-70_geometry_definition.pdf",
         "exists": true,
         "bytes": 423544,
-        "sha256": "550edf07b22fa93b126aadd9a1564a19cc9881ba3e2b54909f9a7453a7ed5ee2"
+        "sha256": "dde7ab82595907da048647a3a739d1544cbf823321c6e72a111a4c597b32e3d4"
       },
       {
         "path": "out/VORTEX-70_design_review.pdf",
         "exists": true,
         "bytes": 19589217,
-        "sha256": "a4a1734973d34c7bbfc4e69fc6df087b8e442631d48a92cdb0ae614ae2ae86dd"
+        "sha256": "c401e0a734b1dae6bb8b2fbb6227b67cdbdaaf1bbd91a18758135483b59838cf"
       },
       {
         "path": "out/renders/01_hero.png",
@@ -9400,8 +9397,8 @@
       {
         "path": "web/assets/metrics.json",
         "exists": true,
-        "bytes": 273821,
-        "sha256": "7e49d689c4009d87d967a92268321b22d546937cd39dbe40596bc1e90e3fce2c"
+        "bytes": 273809,
+        "sha256": "684883e51fb66cd109e1103454c7d341c034e163a082585a013e173476d701b1"
       },
       {
         "path": "web/assets/VORTEX-70_baseline.glb",
@@ -9437,7 +9434,7 @@
         "path": "out/test_results.xml",
         "exists": true,
         "bytes": 1566,
-        "sha256": "47c3f5cc2354613970615fbdd9c4692a50ba711769039949a19010758d28459c"
+        "sha256": "9027b8e07f7b664603e10cbfead04f5d5aea18052baeab12dda59e64cac889ca"
       },
       {
         "path": "out/test_console.log",
