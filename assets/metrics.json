@@ -8,7 +8,7 @@
     "python": "3.12.10",
     "platform": "Windows-11-10.0.26300-SP0",
     "script": "build.py",
-    "timestamp_local": "2026-12-21T22:51:05+0800"
+    "timestamp_local": "2026-12-22T09:41:07+0800"
   },
   "inputs_snapshot": {
     "schema": "vortex70.design_inputs.v1",
@@ -358,9 +358,9 @@
     "raw_brep": {
       "valid": true,
       "solid_count": 1,
-      "volume_mm3": 60050.8769451565,
-      "volume_m3": 6.005087694515651e-05,
-      "surface_area_mm2": 23386.49841216926,
+      "volume_mm3": 60124.19525682221,
+      "volume_m3": 6.0124195256822215e-05,
+      "surface_area_mm2": 23373.277224538233,
       "bbox_mm": {
         "min": [
           -37.5,
@@ -379,32 +379,32 @@
         ]
       },
       "centroid_mm": [
-        0.0023867635461439656,
-        -0.0013718903081848136,
-        9.478826116079926
+        0.001987566789327765,
+        0.00015083629538139215,
+        9.482200322823594
       ],
-      "mass_kg": 0.26602538486704336,
+      "mass_kg": 0.2663501849877224,
       "inertia_tensor_kg_m2": [
         [
-          8.178672841968903e-05,
-          5.940698276979702e-10,
-          -1.1563872751971082e-09
+          8.188204992676867e-05,
+          -1.9860426005539247e-09,
+          -1.0967839940246636e-09
         ],
         [
-          5.940698276979702e-10,
-          8.179830990734206e-05,
-          -1.3339183583156535e-09
+          -1.9860426005539247e-09,
+          8.189356729319453e-05,
+          -2.5629391195271555e-10
         ],
         [
-          -1.1563872751971082e-09,
-          -1.3339183583156535e-09,
-          0.00013504804195886306
+          -1.0967839940246636e-09,
+          -2.5629391195271555e-10,
+          0.00013522674992886698
         ]
       ],
       "inertia_principal_kg_m2": [
-        8.17866980045957e-05,
-        8.179834026391282e-05,
-        0.00013504804201738564
+        8.188171705138607e-05,
+        8.189390014479564e-05,
+        0.0001352267499526485
       ],
       "face_count": 166,
       "edge_count": 964
@@ -412,9 +412,9 @@
     "reimport": {
       "valid": true,
       "solid_count": 1,
-      "volume_mm3": 60088.31138431323,
-      "volume_m3": 6.0088311384313236e-05,
-      "surface_area_mm2": 23395.33150862095,
+      "volume_mm3": 60127.45377817984,
+      "volume_m3": 6.012745377817985e-05,
+      "surface_area_mm2": 23378.880901761182,
       "bbox_mm": {
         "min": [
           -37.5,
@@ -433,40 +433,40 @@
         ]
       },
       "centroid_mm": [
-        0.0006418263779532893,
-        -0.0010722580296322094,
-        9.478732863892121
+        0.0005065359875252852,
+        0.0004108352236115628,
+        9.481618467026655
       ],
-      "mass_kg": 0.2661912194325076,
+      "mass_kg": 0.26636462023733676,
       "inertia_tensor_kg_m2": [
         [
-          8.184281974539786e-05,
-          -1.4254962228142312e-10,
-          1.1810811238648637e-09
+          8.18752104640686e-05,
+          -2.644031152905023e-09,
+          1.4933549834248246e-09
         ],
         [
-          -1.4254962228142312e-10,
-          8.184877120218541e-05,
-          -1.6815295836134732e-09
+          -2.644031152905023e-09,
+          8.188103926343422e-05,
+          -5.942076079525451e-10
         ],
         [
-          1.1810811238648637e-09,
-          -1.6815295836134732e-09,
-          0.00013516529313055056
+          1.4933549834248246e-09,
+          -5.942076079525451e-10,
+          0.00013522619956559943
         ]
       ],
       "inertia_principal_kg_m2": [
-        8.184281630860386e-05,
-        8.184877455978542e-05,
-        0.00013516529320974457
+        8.187418978670531e-05,
+        8.188205989237632e-05,
+        0.00013522619961402063
       ],
       "face_count": 166,
-      "edge_count": 992
+      "edge_count": 971
     },
     "mesh_stl": {
-      "vertices": 686501,
-      "triangles": 1373002,
-      "volume_mm3": 59980.69060177243,
+      "vertices": 671667,
+      "triangles": 1343334,
+      "volume_mm3": 59974.84274369987,
       "watertight": true,
       "bbox_size_mm": [
         75.0,
@@ -475,9 +475,9 @@
       ]
     },
     "mesh_glb": {
-      "vertices": 686501,
-      "triangles": 1373002,
-      "volume_mm3": 59980.69060177243,
+      "vertices": 671667,
+      "triangles": 1343334,
+      "volume_mm3": 59974.84274369987,
       "watertight": true,
       "bbox_min_mm": [
         -37.5,
@@ -496,8 +496,8 @@
       ]
     },
     "render_mesh": {
-      "vertices": 686501,
-      "triangles": 1373002,
+      "vertices": 671667,
+      "triangles": 1343334,
       "watertight": true,
       "bounds_min_mm": [
         -37.5,
@@ -521,39 +521,39 @@
     "bbox_method": "The reported envelope is the min/max of the final B-rep triangulation (0.022 mm linear / 0.13 rad), because OCC BRepBndLib over-estimates some trimmed N-sided BSpline cap faces via untrimmed pole bounds. Volume, mass, centroid and inertia are direct OCC GProp integrals on the B-rep.",
     "mass_and_inertia": {
       "density_kg_m3": 4430.0,
-      "mass_kg": 0.2661912194325076,
+      "mass_kg": 0.26636462023733676,
       "centroid_mm": [
-        0.0006418263779532893,
-        -0.0010722580296322094,
-        9.478732863892121
+        0.0005065359875252852,
+        0.0004108352236115628,
+        9.481618467026655
       ],
       "inertia_tensor_kg_m2": [
         [
-          8.184281974539786e-05,
-          -1.4254962228142312e-10,
-          1.1810811238648637e-09
+          8.18752104640686e-05,
+          -2.644031152905023e-09,
+          1.4933549834248246e-09
         ],
         [
-          -1.4254962228142312e-10,
-          8.184877120218541e-05,
-          -1.6815295836134732e-09
+          -2.644031152905023e-09,
+          8.188103926343422e-05,
+          -5.942076079525451e-10
         ],
         [
-          1.1810811238648637e-09,
-          -1.6815295836134732e-09,
-          0.00013516529313055056
+          1.4933549834248246e-09,
+          -5.942076079525451e-10,
+          0.00013522619956559943
         ]
       ],
       "inertia_principal_kg_m2": [
-        8.184281630860386e-05,
-        8.184877455978542e-05,
-        0.00013516529320974457
+        8.187418978670531e-05,
+        8.188205989237632e-05,
+        0.00013522619961402063
       ],
-      "volume_mm3_reimport": 60088.31138431323
+      "volume_mm3_reimport": 60127.45377817984
     },
     "measured_limits": {
       "tip_radius_R2_mm": 37.50000132975787,
-      "outlet_radius_mm": 37.47124165899215,
+      "outlet_radius_mm": 37.4652649618053,
       "outlet_tip_z_mm": 9.0,
       "outlet_hub_z_mm": 3.0,
       "outlet_blade_height_mm": 6.0,
@@ -565,32 +565,32 @@
       ],
       "blade_lobe_probe": {
         "count": 14,
-        "duty_fraction": 0.0504159000685738,
+        "duty_fraction": 0.05056657161555109,
         "probe_radius_mm": 37.0,
         "probe_z_mm": 6.0,
         "circle_crossings": 28,
-        "lobe_angular_width_deg_mean": 1.296408858906183,
-        "lobe_angular_width_deg_min": 1.1217151680906552,
-        "lobe_angular_width_deg_max": 1.471101324775306,
-        "pitch_deg_min": 25.692765698916915,
-        "pitch_deg_max": 25.735805343213354,
-        "pitch_deg_mean": 25.712630313832303,
+        "lobe_angular_width_deg_mean": 1.3002832701141709,
+        "lobe_angular_width_deg_min": 1.1294863306105898,
+        "lobe_angular_width_deg_max": 1.4710792621963806,
+        "pitch_deg_min": 25.692841576533947,
+        "pitch_deg_max": 25.735730333842813,
+        "pitch_deg_mean": 25.712636252249233,
         "method": "Final B-rep tessellation sectioned by plane z=6.0 mm; projected polylines intersected with circle r=37.0 mm; 28 crossings form 14 closed material intervals."
       },
       "minimum_normal_thickness": {
-        "min_normal_thickness_mm": 0.3774836515884554,
+        "min_normal_thickness_mm": 0.3783346293395399,
         "weakest_sample": {
           "m": 0.9768000000000001,
           "u": 0.975,
           "splitter": true,
           "t_nominal_mm": 0.4089268248996797,
-          "measured_mm": 0.3774836515884554
+          "measured_mm": 0.3783346293395399
         },
         "nominal_min_thickness_mm": 0.3168000048362073,
-        "main_min_mm": 0.4155999893902298,
-        "splitter_min_mm": 0.3774836515884554,
+        "main_min_mm": 0.41690972259218406,
+        "splitter_min_mm": 0.3783346293395399,
         "ray_count_requested": 798,
-        "ray_count_valid": 714,
+        "ray_count_valid": 711,
         "method": "IntCurvesFace-equivalent via trimesh RayMeshIntersector on the final B-rep tessellation; samples at 14 span stations and ~30 streamwise locations for each blade population; N from frozen camber surface; entry-to-exit distance along −N."
       },
       "envelope_bbox_mm": [
@@ -610,7 +610,7 @@
         "span_sections": 16,
         "profile_points": 174,
         "root_extension_mm": 0.3,
-        "volume_mm3": 742.047864978007,
+        "volume_mm3": 746.6287678882261,
         "m_min": 0.0,
         "m_max": 1.0,
         "max_half_thickness_mm": 1.1,
@@ -620,12 +620,12 @@
         "radial_target_mm": 37.46,
         "thickness_application": "true normal offset C +/- (t/2) N with smooth span-profile envelope shift",
         "radial_calibration_target_mm": 37.46,
-        "radial_calibration_mesh_rmax_mm": 37.471432214567216,
+        "radial_calibration_mesh_rmax_mm": 37.46592207613246,
         "radial_calibration_attempts": [
           {
             "attempt": 1,
             "radial_target_mm": 37.46,
-            "mesh_rmax_mm": 37.471432214567216
+            "mesh_rmax_mm": 37.46592207613246
           }
         ]
       },
@@ -635,27 +635,27 @@
         "span_sections": 16,
         "profile_points": 132,
         "root_extension_mm": 0.3,
-        "volume_mm3": 319.12999986140153,
+        "volume_mm3": 318.32658450324317,
         "m_min": 0.42,
         "m_max": 1.0,
         "max_half_thickness_mm": 0.989899739719648,
         "min_half_thickness_mm": 0.15840000000000004,
-        "max_radial_envelope_shift_mm": 0.5072970848117251,
+        "max_radial_envelope_shift_mm": 0.5029839750541854,
         "max_axial_envelope_shift_mm": 0.0,
-        "radial_target_mm": 37.24855107949795,
+        "radial_target_mm": 37.25286418925549,
         "thickness_application": "true normal offset C +/- (t/2) N with smooth span-profile envelope shift",
-        "radial_calibration_target_mm": 37.24855107949795,
-        "radial_calibration_mesh_rmax_mm": 37.465384707083814,
+        "radial_calibration_target_mm": 37.25286418925549,
+        "radial_calibration_mesh_rmax_mm": 37.465522179058496,
         "radial_calibration_attempts": [
           {
             "attempt": 1,
             "radial_target_mm": 37.46,
-            "mesh_rmax_mm": 37.67144892050205
+            "mesh_rmax_mm": 37.66713581074451
           },
           {
             "attempt": 2,
-            "radial_target_mm": 37.24855107949795,
-            "mesh_rmax_mm": 37.465384707083814
+            "radial_target_mm": 37.25286418925549,
+            "mesh_rmax_mm": 37.465522179058496
           }
         ]
       },
@@ -712,32 +712,32 @@
         "envelope_preserving_span_shift": "each constant-u profile (including rounded LE/TE caps) is rigidly shifted radially by dr(u) and axially by dz(u); dr(u) is calibrated so the tessellated blade reaches R2=37.5 mm; dz(u) keeps the outlet tip band (r>=37.44, 8.5<=z<=9.5) at z<=9.0 mm",
         "main_max_radial_shift_mm": 0.32432726797657807,
         "main_max_axial_shift_mm": 0.0657429333859838,
-        "splitter_max_radial_shift_mm": 0.5072970848117251,
+        "splitter_max_radial_shift_mm": 0.5029839750541854,
         "splitter_max_axial_shift_mm": 0.0,
         "main_calibration_target_mm": 37.46,
-        "splitter_calibration_target_mm": 37.24855107949795,
-        "main_calibration_mesh_rmax_mm": 37.471432214567216,
-        "splitter_calibration_mesh_rmax_mm": 37.465384707083814,
-        "round_edge_caps": "true semicircular LE/TE caps in the local (T,N) plane with 13 intervals per cap",
+        "splitter_calibration_target_mm": 37.25286418925549,
+        "main_calibration_mesh_rmax_mm": 37.46592207613246,
+        "splitter_calibration_mesh_rmax_mm": 37.465522179058496,
+        "round_edge_caps": "true semicircular LE/TE caps in the local (T,N) plane with 13 intervals per cap; free tip capped by a ruled face between the +N and -N boundary edges (no N-sided fill across the long thin tip loop); root cap is an N-sided fill hidden in the hub",
         "note": "The rigid span-profile shift changes no normal wall thickness; only the whole profile position moves to keep the frozen radial and outlet envelope. Final-B-rep rays give the delivered QA estimate; the QA mesh uses 0.022 mm linear / 0.13 rad angular deflection."
       },
       "closure": "non-planar constant-u section wires were capped with C0 N-sided fills, sewn into a closed shell, oriented to positive volume, then sequentially fused with the hub; each union checked valid, one solid, positive volume"
     },
     "timings_s": {
-      "hub": 0.0037089999532327056,
-      "main_blade": 1.2625088000204414,
-      "splitter_blade": 2.713649500044994,
-      "fusion": 600.5742393999826,
-      "total": 604.5541067000013
+      "hub": 0.003984699957072735,
+      "main_blade": 0.8507600000593811,
+      "splitter_blade": 1.974733499926515,
+      "fusion": 657.1338241000194,
+      "total": 659.9633022999624
     },
     "quarter_cut": {
       "valid": true,
       "metrics": {
         "valid": true,
         "solid_count": 1,
-        "volume_mm3": 45013.395446014314,
-        "volume_m3": 4.501339544601432e-05,
-        "surface_area_mm2": 18595.911875248796,
+        "volume_mm3": 60069.028651354776,
+        "volume_m3": 6.006902865135478e-05,
+        "surface_area_mm2": 24475.968206218837,
         "bbox_mm": {
           "min": [
             -37.5000001,
@@ -756,35 +756,35 @@
           ]
         },
         "centroid_mm": [
-          -4.474267823099147,
-          -4.475368452111084,
-          9.464954227008718
+          0.0005103782434197646,
+          -0.013364331596094108,
+          9.479100404205981
         ],
-        "mass_kg": 0.1994093418258434,
+        "mass_kg": 0.2661057969255017,
         "inertia_tensor_kg_m2": [
           [
-            5.731328387651504e-05,
-            1.4748361709102533e-05,
-            -1.2126980466532546e-06
+            8.18194421934688e-05,
+            -4.433779336140732e-09,
+            -9.994450564201605e-11
           ],
           [
-            1.4748361709102533e-05,
-            5.730026568650394e-05,
-            -1.239282889894473e-06
+            -4.433779336140732e-09,
+            8.179057116664446e-05,
+            1.1189376576134889e-08
           ],
           [
-            -1.2126980466532546e-06,
-            -1.239282889894473e-06,
-            9.329622325172742e-05
+            -9.994450564201605e-11,
+            1.1189376576134889e-08,
+            0.0001350814921688235
           ]
         ],
         "inertia_principal_kg_m2": [
-          4.255840437028168e-05,
-          7.191454610423443e-05,
-          9.343682234023034e-05
+          8.178990331424824e-05,
+          8.182010769626548e-05,
+          0.000135081494518423
         ],
-        "face_count": 149,
-        "edge_count": 898
+        "face_count": 217,
+        "edge_count": 1229
       }
     }
   },
@@ -1128,28 +1128,28 @@
       "density_kg_m3": 4430.0,
       "poissons_ratio": 0.34,
       "youngs_modulus_GPa": 114.0,
-      "mass_kg_from_brep": 0.2661912194325076,
-      "inertia_zz_kg_m2_from_brep": 0.00013516529313055056,
-      "rotational_kinetic_energy_at_speed_kJ": 5.354640054100424
+      "mass_kg_from_brep": 0.26636462023733676,
+      "inertia_zz_kg_m2_from_brep": 0.00013522619956559943,
+      "rotational_kinetic_energy_at_speed_kJ": 5.357052892700568
     },
     "blade_force_basis": {
       "main": {
         "count": 7,
-        "volume_mm3": 742.047864978007,
-        "mass_kg": 0.0032872720418525717,
-        "centroid_radial_mm": 18.639888978090422,
-        "centrifugal_force_per_blade_N": 4854.830310892489,
-        "total_group_force_N": 33983.812176247426
+        "volume_mm3": 746.6287678882261,
+        "mass_kg": 0.003307565441744842,
+        "centroid_radial_mm": 18.65537262754632,
+        "centrifugal_force_per_blade_N": 4888.858429318205,
+        "total_group_force_N": 34222.00900522743
       },
       "splitter": {
         "count": 7,
-        "volume_mm3": 319.12999986140153,
-        "mass_kg": 0.001413745899386009,
-        "centroid_radial_mm": 27.393273941708117,
-        "centrifugal_force_per_blade_N": 3068.3887815542002,
-        "total_group_force_N": 21478.7214708794
+        "volume_mm3": 318.32658450324317,
+        "mass_kg": 0.0014101867693493673,
+        "centroid_radial_mm": 27.389165263460917,
+        "centrifugal_force_per_blade_N": 3060.2049944573764,
+        "total_group_force_N": 21421.434961201634
       },
-      "total_force_N": 55462.533647126824,
+      "total_force_N": 55643.44396642907,
       "note": "Standalone blade B-rep volume integrals; root extension included; not used for root stress."
     },
     "items": [
@@ -1178,7 +1178,7 @@
       {
         "id": "struct.blades_centrifugal_force",
         "description": "14 片叶片总离心力（由独立叶片 B-rep 质量/质心积分）",
-        "value": 55462.533647126824,
+        "value": 55643.44396642907,
         "unit": "N",
         "limit": null,
         "comparator": "reported",
@@ -9295,7 +9295,7 @@
       "id": "geom.outlet_radius",
       "group": "geometry",
       "description": "出口尾缘叶尖半径",
-      "value": 37.47124165899215,
+      "value": 37.4652649618053,
       "unit": "mm",
       "limit": 37.44,
       "comparator": "within_tolerance",
@@ -9376,13 +9376,13 @@
       "id": "geom.min_normal_blade_thickness",
       "group": "geometry",
       "description": "沿叶高最小法向叶片厚度估计（最终实体网格射线法）",
-      "value": 0.3774836515884554,
+      "value": 0.3783346293395399,
       "unit": "mm",
       "limit": 0.3,
       "comparator": ">=",
       "pass": true,
       "status": "PASS",
-      "method": "IntCurvesFace-equivalent via trimesh RayMeshIntersector on the final B-rep tessellation; samples at 14 span stations and ~30 streamwise locations for each blade population; N from frozen camber surface; entry-to-exit distance along −N.; 714 valid rays; nominal minimum 0.3168 mm at splitter tip trailing edge"
+      "method": "IntCurvesFace-equivalent via trimesh RayMeshIntersector on the final B-rep tessellation; samples at 14 span stations and ~30 streamwise locations for each blade population; N from frozen camber surface; entry-to-exit distance along −N.; 711 valid rays; nominal minimum 0.3168 mm at splitter tip trailing edge"
     },
     {
       "id": "aero.U2",
@@ -9570,8 +9570,8 @@
     "failed": 0,
     "skipped": 0,
     "tests": 12,
-    "duration_s": 22.997,
-    "summary": "12 passed, 0 failed, 0 skipped in 23.00s",
+    "duration_s": 22.083,
+    "summary": "12 passed, 0 failed, 0 skipped in 22.08s",
     "junit_xml": "out/test_results.xml",
     "cases": [
       {
@@ -9582,12 +9582,12 @@
       {
         "name": "tests.test_artifacts::test_renders_are_rgb_and_large_enough",
         "status": "passed",
-        "time_s": 0.008
+        "time_s": 0.01
       },
       {
         "name": "tests.test_artifacts::test_review_and_drawing_pdfs",
         "status": "passed",
-        "time_s": 0.12
+        "time_s": 0.144
       },
       {
         "name": "tests.test_artifacts::test_metrics_shape_and_required_sections",
@@ -9597,27 +9597,27 @@
       {
         "name": "tests.test_artifacts::test_web_is_offline_and_measured",
         "status": "passed",
-        "time_s": 0.01
+        "time_s": 0.009
       },
       {
         "name": "tests.test_artifacts::test_source_has_no_placeholder_core_stubs",
         "status": "passed",
-        "time_s": 0.002
+        "time_s": 0.13
       },
       {
         "name": "tests.test_cad_quality::test_final_brep_is_one_valid_closed_solid_with_bore_and_14_blades",
         "status": "passed",
-        "time_s": 4.567
+        "time_s": 4.573
       },
       {
         "name": "tests.test_cad_quality::test_step_roundtrip_volume_and_bbox_agree",
         "status": "passed",
-        "time_s": 4.156
+        "time_s": 4.092
       },
       {
         "name": "tests.test_cad_quality::test_stl_and_glb_match_final_brep_mass_properties",
         "status": "passed",
-        "time_s": 4.164
+        "time_s": 4.671
       },
       {
         "name": "tests.test_engineering::test_1d_and_rotating_disc_hand_calculations",
@@ -9632,19 +9632,19 @@
       {
         "name": "tests.test_engineering::test_thickness_perturbation_10pct_regenerates_parameterised_blade",
         "status": "passed",
-        "time_s": 8.497
+        "time_s": 6.65
       }
     ],
     "returncode": 0,
-    "wall_seconds": 23.657623767852783,
-    "console_tail": "<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n----- generated xml file: D:\\project\\model_test\\cad\\out\\test_results.xml ------\n12 passed, 5 warnings in 23.00s\n\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute",
+    "wall_seconds": 23.014631748199463,
+    "console_tail": "<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n----- generated xml file: D:\\project\\model_test\\cad\\out\\test_results.xml ------\n12 passed, 5 warnings in 22.08s\n\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute",
     "artifact_recheck": {
       "status": "passed",
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "duration_s": 0.228,
-      "summary": "4 passed, 0 failed, 0 skipped in 0.23s",
+      "duration_s": 0.258,
+      "summary": "4 passed, 0 failed, 0 skipped in 0.26s",
       "command": "python -m pytest -q"
     }
   },
@@ -9668,36 +9668,36 @@
         "path": "README.md",
         "exists": true,
         "bytes": 8464,
-        "sha256": "80a715055a61cbdb7677fe3a42de05da8c4caf87664e99de0a83631a7f7ebb46"
+        "sha256": "847d47498f1d02cf81754a54e73fda8ad26a5cced2a4bc0f808478dfba67da4c"
       },
       {
         "path": "out/cad/VORTEX-70_baseline.step",
         "exists": true,
-        "bytes": 69329275,
-        "sha256": "b8a94f633b9bc3ef9f245da944316de89edad40172968d1995e6f393dbdd9e6e"
+        "bytes": 66595672,
+        "sha256": "86568ab080d72159301bac8b3eca7e370e8a95e44ce1a08a69c6bd8e41f0488c"
       },
       {
         "path": "out/cad/VORTEX-70_baseline.stl",
         "exists": true,
-        "bytes": 68650184,
-        "sha256": "4620befa604190df14ee00dd44bc53f1be22e5609f44dc42909271091db3cb19"
+        "bytes": 67166784,
+        "sha256": "bc777687c662438ebb5ee962340d02bc9d002b8f5ba2a6e16235361f744c96eb"
       },
       {
         "path": "out/cad/VORTEX-70_baseline.glb",
         "exists": true,
-        "bytes": 24715012,
-        "sha256": "6cc18043d0d34ce48ecd0554312eca1cb0f983a6f7030210502a90c703dac1cb"
+        "bytes": 24180988,
+        "sha256": "2cf2c54e03a6ab9575b0d77ffa07f21157b12670c6b4310f71928ead9de0136e"
       },
       {
         "path": "out/metrics.json",
         "exists": true,
-        "bytes": 292016
+        "bytes": 293133
       },
       {
         "path": "out/docs/VORTEX-70_engineering_report.md",
         "exists": true,
-        "bytes": 25503,
-        "sha256": "e0f902ff2a799fc3e0b66e865b96c7a94ba0f493a33c4f845a6ba5786a89fc1b"
+        "bytes": 25502,
+        "sha256": "fe6705a8ac4297523721f363eb58314f84a113b73b253f82f32f902b8e6886c5"
       },
       {
         "path": "out/drawings/VORTEX-70_01_meridional_definition.svg",
@@ -9715,37 +9715,37 @@
         "path": "out/drawings/VORTEX-70_geometry_definition.pdf",
         "exists": true,
         "bytes": 468448,
-        "sha256": "f430476fe4258f8cb6d787a32874b1c45376253f0bc4513ba56ea9403c81c583"
+        "sha256": "c965c75083c3989534b73ac5bc8941585bff8f5f00e9795ef6e2e23661666a78"
       },
       {
         "path": "out/VORTEX-70_design_review.pdf",
         "exists": true,
-        "bytes": 20742998,
-        "sha256": "50829038fece64cde0b71889092f525e9956e3d7099ab55190cee10eb15abeee"
+        "bytes": 21448797,
+        "sha256": "93140c958a66906628e63297afcd85a173e204fc3b8350b53843449d707f97db"
       },
       {
         "path": "out/renders/01_hero.png",
         "exists": true,
-        "bytes": 3225381,
-        "sha256": "081521d94551a6e017aac353f931d51f0d22b41b1845eb271e3013dd9eac4b47"
+        "bytes": 3413247,
+        "sha256": "dbbc4976a686680cc4f91d00fc5bac77501e52f0e7506783e4df4f192e1fa1a4"
       },
       {
         "path": "out/renders/02_cutaway.png",
         "exists": true,
-        "bytes": 3020302,
-        "sha256": "6527e364650bf60f4a1ea6603f57dbda3cbaa864817afb211643c2530c945d74"
+        "bytes": 3190535,
+        "sha256": "80fe7342d846322b9ba2114ccc676f6efbf0af97bdaeed1191c7af7a0947a005"
       },
       {
         "path": "out/renders/03_anatomy.png",
         "exists": true,
-        "bytes": 2585137,
-        "sha256": "ef725bb7ddaedf2e939bf0cd51beb29c877a79f0e608bbf9a45c5b98ed2d3a5e"
+        "bytes": 2584930,
+        "sha256": "53e742040bb1b80442e8668d2c65ecd53c3bf5e13a6eceaae71045018bb3d59b"
       },
       {
         "path": "out/renders/04_detail.png",
         "exists": true,
-        "bytes": 3079675,
-        "sha256": "8f296a5312011969084df268526c64a528f26a0fa8124a0e5c7bcaa6b1f55a5e"
+        "bytes": 3075180,
+        "sha256": "80efb0c93ca79d6f2e06176a54408e7692f3ead028cbd78f3c6d458cbf47a29a"
       },
       {
         "path": "out/renders/05_blade_map.png",
@@ -9756,14 +9756,14 @@
       {
         "path": "out/renders/06_poster.png",
         "exists": true,
-        "bytes": 3498230,
-        "sha256": "713e489b58d33f660e9c26460c878bd95f4895834d90d506ead182b6caa553e0"
+        "bytes": 3551839,
+        "sha256": "49353c96746c93fa46e0f62edc917536368d25c1c8de8b6de94c22870f905875"
       },
       {
         "path": "web/index.html",
         "exists": true,
         "bytes": 30935,
-        "sha256": "2b2c01ca737825c1a2f5afbfaf736257efb5488982611d9bd016e3215f9e88e0"
+        "sha256": "beb70472f8b3af2c7822789c1cd4a9dfcddc12632ee045ae78591e713484034b"
       },
       {
         "path": "web/style.css",
@@ -9774,50 +9774,50 @@
       {
         "path": "web/assets/app.js",
         "exists": true,
-        "bytes": 573852,
-        "sha256": "c2c0d875aca866d3184f61e85cb18e0408f0212abfdb170b52fe98280f43916e"
+        "bytes": 573855,
+        "sha256": "550de145e22e43b862a7a2235ff131f35feeca8527c82b1f64903f4785934ec6"
       },
       {
         "path": "web/assets/metrics.json",
         "exists": true,
-        "bytes": 292016,
-        "sha256": "d3325b309b75a743a3092bfd8cbb6b477971318eabd9805ab69356bc0750d3b7"
+        "bytes": 293133,
+        "sha256": "a44502fa5690c3d3bb1f7679ca06537fb4d5319eda56af34c7815f32b8463f3d"
       },
       {
         "path": "web/assets/VORTEX-70_baseline.glb",
         "exists": true,
-        "bytes": 3516452,
-        "sha256": "ad03a1710249ecc620206ecbe5917ec43e88fdc7b84d616a81cbb3dc88503e92"
+        "bytes": 3470336,
+        "sha256": "2eb872af6891598982197b98b4fb80a6dc22e13611bd08dd9fac992cf871e407"
       },
       {
         "path": "web/assets/hero_render.png",
         "exists": true,
-        "bytes": 1426261,
-        "sha256": "a81a852e1101400f95bfb33e0411c3545defc28d44ca20bbec44648218ade7df"
+        "bytes": 1509733,
+        "sha256": "6ee8b469d7fa9e9aa0b8f84b42f95012b7e6853db264a2dad1085192d4d45e5f"
       },
       {
         "path": "out/web_screenshots/desktop_1440x900.png",
         "exists": true,
-        "bytes": 847590,
-        "sha256": "19518652e5c6073af1c613684d98d4ef7abc4a17caa46ea0ae0d6cf33d5ffe05"
+        "bytes": 874910,
+        "sha256": "7e6a46977ee150b1d3cbb066d12621aa8b1e0e15562285c252ba9f5766e23db9"
       },
       {
         "path": "out/web_screenshots/mobile_390x844.png",
         "exists": true,
-        "bytes": 248193,
-        "sha256": "08e8ab3d2a10b212d767c0dbac6cdc17532921d05ce71ded54ade16b63085970"
+        "bytes": 252767,
+        "sha256": "531f1cfebb14a2cb78354ebc8c0b139371fe21aa5a24c85bdbc92ba541850e44"
       },
       {
         "path": "out/web_screenshots/web_check.json",
         "exists": true,
         "bytes": 3011,
-        "sha256": "85fb2b42f12479cc360e6ce34f4b57fd3cdb86b29ec1cfd00d6c68ae90aea81f"
+        "sha256": "3b3e0937a97830121e32a59fb6ea6da3d0f5e81a868c037fc769bca7efaa8d37"
       },
       {
         "path": "out/test_results.xml",
         "exists": true,
         "bytes": 1567,
-        "sha256": "358782831f9c9dca53887480e8bee4ce6b0b6046d6f212caa4b2d2949c1c2ee9"
+        "sha256": "5825a01f3b3e35670fe62a63a2d7fe4576593028800a4f926953c41c22d5442e"
       },
       {
         "path": "out/test_console.log",
@@ -9827,39 +9827,78 @@
       {
         "path": "out/build.log",
         "exists": true,
-        "bytes": 1835
+        "bytes": 33333
       }
     ],
     "all_p0_present": true
   },
   "visuals": {
     "raw_render": {
-      "reused": true
+      "hero": {
+        "scene": "hero",
+        "seconds": 106.70214319229126,
+        "bytes": 4368104,
+        "width": 2560,
+        "height": 1600,
+        "samples": 72
+      },
+      "cutaway": {
+        "scene": "cutaway",
+        "seconds": 112.82472515106201,
+        "bytes": 4068499,
+        "width": 2560,
+        "height": 1600,
+        "samples": 72
+      },
+      "anatomy": {
+        "scene": "anatomy",
+        "seconds": 83.86035013198853,
+        "bytes": 3548901,
+        "width": 2560,
+        "height": 1600,
+        "samples": 72
+      },
+      "detail": {
+        "scene": "detail",
+        "seconds": 208.6277277469635,
+        "bytes": 4053792,
+        "width": 2560,
+        "height": 1600,
+        "samples": 88
+      },
+      "poster": {
+        "scene": "poster",
+        "seconds": 161.74053168296814,
+        "bytes": 5140647,
+        "width": 1800,
+        "height": 2880,
+        "samples": 72
+      }
     },
     "final": {
       "01_hero.png": {
         "width": 2560,
         "height": 1600,
         "mode": "RGB",
-        "bytes": 3225381
+        "bytes": 3413247
       },
       "02_cutaway.png": {
         "width": 2560,
         "height": 1600,
         "mode": "RGB",
-        "bytes": 3020302
+        "bytes": 3190535
       },
       "03_anatomy.png": {
         "width": 2560,
         "height": 1600,
         "mode": "RGB",
-        "bytes": 2585137
+        "bytes": 2584930
       },
       "04_detail.png": {
         "width": 2560,
         "height": 1600,
         "mode": "RGB",
-        "bytes": 3079675
+        "bytes": 3075180
       },
       "05_blade_map.png": {
         "width": 2560,
@@ -9871,13 +9910,13 @@
         "width": 1800,
         "height": 2880,
         "mode": "RGB",
-        "bytes": 3498230
+        "bytes": 3551839
       }
     },
     "engine": "Blender 4.2.3 LTS Cycles CPU, OIDN denoise, AgX; typography overlays Pillow; blade map matplotlib"
   },
   "web": {
-    "url_served": "http://127.0.0.1:50335/index.html",
+    "url_served": "http://127.0.0.1:64507/index.html",
     "offline_assets_only": true,
     "passed": true,
     "notes": "Headless Chromium with SwiftShader WebGL. No external network requests were permitted by the test harness. Screenshots are real viewport captures.",
@@ -9900,7 +9939,7 @@
             "ready": true,
             "loaded": true,
             "error": null,
-            "triangles": 195306,
+            "triangles": 192744,
             "wireframe": false
           },
           "checksRows": 14,
@@ -9941,7 +9980,7 @@
             "ready": true,
             "loaded": true,
             "error": null,
-            "triangles": 195306,
+            "triangles": 192744,
             "wireframe": false
           },
           "checksRows": 14,
@@ -10034,7 +10073,7 @@
   "review_pdf": {
     "path": "D:\\project\\model_test\\cad\\out\\VORTEX-70_design_review.pdf",
     "pages": 10,
-    "bytes": 20742998,
+    "bytes": 21448797,
     "page_details": [
       {
         "page": 1,
@@ -10130,7 +10169,7 @@
         "height_pt": 594.96,
         "width_mm": 297.01,
         "height_mm": 209.89,
-        "text_chars": 1376,
+        "text_chars": 1431,
         "fonts": [
           "",
           "",

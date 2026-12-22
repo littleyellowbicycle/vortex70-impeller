@@ -8,9 +8,9 @@
 
 ## 1. 执行摘要
 
-- 最终基线为**一个合法、封闭、连通的 B-rep 实体**；STEP 再导入实体数 1、valid = `true`，面数 166，边数 992。
-- 再导入体积 **60088.3 mm³**，质量 **0.26619 kg**（ρ = 4430 kg/m³）；原始 B-rep 体积 60050.9 mm³，往返偏差 0.0623%。
-- 最终 B-rep 三角化包络 **75.00 × 74.98 × 31.50 mm**（X × Y × Z）；STL 与 GLB 均由同一最终几何按 0.022 mm / 0.13 rad 网格化，三角面 1,373,002，watertight = `true` / `true`，体积 59980.7 mm³。
+- 最终基线为**一个合法、封闭、连通的 B-rep 实体**；STEP 再导入实体数 1、valid = `true`，面数 166，边数 971。
+- 再导入体积 **60127.5 mm³**，质量 **0.26636 kg**（ρ = 4430 kg/m³）；原始 B-rep 体积 60124.2 mm³，往返偏差 0.0054%。
+- 最终 B-rep 三角化包络 **75.00 × 74.98 × 31.50 mm**（X × Y × Z）；STL 与 GLB 均由同一最终几何按 0.022 mm / 0.13 rad 网格化，三角面 1,343,334，watertight = `true` / `true`，体积 59974.8 mm³。
 - 判定汇总：**13 PASS / 1 ATTENTION / 14 项**。ATTENTION 项：`aero.eta_implied_at_target_PR`。
 - 气动筛算要点：U₂ = 333.79 m/s（限值 380）；进口叶尖相对马赫数 0.618（限值 0.80）；在 η_is = 0.78 假设下，滑移–连续闭合预测 PR = 2.056（目标 1.90）；但闭合成目标压比所需隐含效率 0.6864 低于 0.78。
 - 结构筛算要点：等厚旋转圆盘孔边周向应力 414.23 MPa；对 Rp0.2 = 880 MPa 的筛算 SF = 2.124 ≥ 1.5（许用应力 586.67 MPa）。**这是解析筛算，不是 FEA，也不是强度认证。**
@@ -52,8 +52,8 @@
 
 - 冻结厚度律：tmax(u) 线性插值 2.2 → 1.6 → 1.1 mm（u=0/0.5/1）；相对厚度分布沿 ξ 用 PCHIP（前缘 0.35、峰值 1.0、尾缘 0.32）。主叶片 ξ=m；分流叶片 ξ=(m−0.42)/0.58，并在同叶高处乘以 0.9。名义最小厚度为分流叶片尾缘叶尖 **0.3168 mm**。
 - 实现采用**真实法向偏置**：S+/S− = C(m,u) ± t(m,u)/2 · N(m,u)。N 由冻结中曲面的 du×dm 单位化并对 +eθ 定向，因此法向壁厚由构造直接保持；不再使用周向偏置、1/|N·eθ| 补偿或 1.75 倍校准。两端为局部 (T,N) 平面内的半圆边。
-- **包络保形平移：**每个恒定 u 截面（含圆边）整体做径向平移 dr(u) 与轴向平移 dz(u)，随叶高平滑变化；主叶片最大径向平移 **0.324 mm**、最大轴向平移 **0.066 mm**，分流叶片为 **0.507 / 0.000 mm**。径向目标经 0.04 mm 网格半径校准（主/分流校准后 rmax 分别为 **37.471 / 37.465 mm**），最终 0.022 mm 网格的 R2 与出口包络由 QA 实测复核。该整体平移不改变法向厚度。
-- **射线复核：**最终 B-rep 网格上的法向射线实测最小壁厚为 **0.377 mm**（≥ 0.30 mm）；名义最小值为 0.317 mm。该估计不是逐点认证，也不是 CFD/FEA。
+- **包络保形平移：**每个恒定 u 截面（含圆边）整体做径向平移 dr(u) 与轴向平移 dz(u)，随叶高平滑变化；主叶片最大径向平移 **0.324 mm**、最大轴向平移 **0.066 mm**，分流叶片为 **0.503 / 0.000 mm**。径向目标经 0.04 mm 网格半径校准（主/分流校准后 rmax 分别为 **37.466 / 37.466 mm**），最终 0.022 mm 网格的 R2 与出口包络由 QA 实测复核。该整体平移不改变法向厚度。
+- **射线复核：**最终 B-rep 网格上的法向射线实测最小壁厚为 **0.378 mm**（≥ 0.30 mm）；名义最小值为 0.317 mm。该估计不是逐点认证，也不是 CFD/FEA。
 - 每个截面包含 +N 叶面、−N 叶面与首尾半圆角；分流叶片从 m=0.42 开始，截面向后延伸至 m=1。根部沿轮毂流向曲线的内法向多延伸 0.30 mm 的截面，使融合时穿透轮毂。
 
 ### 3.3 放样、封闭与布尔
@@ -68,14 +68,14 @@
 
 | 对象 | valid / 单体数 | 体积 mm³ | 质量 kg | 包围盒 mm (X×Y×Z) |
 |---|---:|---:|---:|---|
-| 原始 B-rep | True / 1 | 60050.88 | 0.266025 | 75.000 × 74.978 × 31.500 |
-| STEP 再导入 | True / 1 | 60088.31 | 0.266191 | 75.000 × 74.978 × 31.500 |
-| STL（同最终几何） | watertight=True | 59980.69 | — | 75.000 × 74.978 × 31.500 |
-| GLB（同最终几何） | watertight=True | 59980.69 | — | 75.000 × 74.978 × 31.500 |
+| 原始 B-rep | True / 1 | 60124.20 | 0.266350 | 75.000 × 74.978 × 31.500 |
+| STEP 再导入 | True / 1 | 60127.45 | 0.266365 | 75.000 × 74.978 × 31.500 |
+| STL（同最终几何） | watertight=True | 59974.84 | — | 75.000 × 74.978 × 31.500 |
+| GLB（同最终几何） | watertight=True | 59974.84 | — | 75.000 × 74.978 × 31.500 |
 
-- **STEP：** AP214IS，单位 mm；由 OCP `STEPControl_Writer` 写出，`STEPControl_Reader` 读回；读回后单实体数 1，valid=True。原/读回体积偏差 0.0623%。
-- **质心（再导入）：** [0.000642, -0.001072, 9.4787] mm。**Izz（@COM）：** 1.35165293e-04 kg·m²；主惯量 [8.184282e-05, 8.184877e-05, 1.351653e-04] kg·m²。
-- **网格化公差：** STL/GLB 用线性挠度 0.022 mm、角度挠度 0.13 rad；1,373,002 个三角面，686,501 个顶点。与 STEP 再导入体积偏差 0.179%。渲染用独立网格为 0.022 mm / 0.13 rad，仍由同一最终 B-rep 网格化。
+- **STEP：** AP214IS，单位 mm；由 OCP `STEPControl_Writer` 写出，`STEPControl_Reader` 读回；读回后单实体数 1，valid=True。原/读回体积偏差 0.0054%。
+- **质心（再导入）：** [0.000507, 0.000411, 9.4816] mm。**Izz（@COM）：** 1.35226200e-04 kg·m²；主惯量 [8.187419e-05, 8.188206e-05, 1.352262e-04] kg·m²。
+- **网格化公差：** STL/GLB 用线性挠度 0.022 mm、角度挠度 0.13 rad；1,343,334 个三角面，671,667 个顶点。与 STEP 再导入体积偏差 0.254%。渲染用独立网格为 0.022 mm / 0.13 rad，仍由同一最终 B-rep 网格化。
 - **包围盒口径：**最终包络取最终 B-rep 三角化的顶点 min/max（公差 0.022 mm / 0.13 rad），而非 `BRepBndLib.AddOptimal` 的返回值；该 OCC 例程会把部分 N-sided 封口曲面的未裁剪 BSpline 极点计入，给出偏大的极值（例如 z>45 mm 的假性上界），与真实裁剪曲面和三角化不一致。体积/质量/质心/惯量仍来自 OCC GProp 的 B-rep 积分。此口径在 `metrics.geometry.bbox_method` 明示。
 
 **最终 B-rep 上的几何测量与限值：**
@@ -89,10 +89,10 @@
 | 最终实体在 r=37.0 mm、z=6.0 mm 圆周探针上计得的叶片瓣数 | 14 count | = 14 | PASS | Final B-rep tessellation sectioned by plane z=6.0 mm; projected polylines intersected with circle r=37.0 mm; 28 crossings form 14 closed material intervals. Build records 7 main + 7 splitter solids fused. |
 | 主叶片数（参数化构造与融合工具体计数） | 7 count | = 7 | PASS | Seven main blade solids generated from the frozen full-length camber and each fused into the hub; the final planar-section / circle-crossing probe independently confirms 14 blade lobes total. |
 | 分流叶片数（m≥0.42，半节距，0.9 厚度） | 7 count | = 7 | PASS | Seven splitter solids generated for m∈[0.42,1], shifted +360/14 deg, thickness×0.9, each fused; the final planar-section / circle-crossing probe confirms 14 lobes. |
-| 沿叶高最小法向叶片厚度估计（最终实体网格射线法） | 0.377 mm | >= 0.3 | PASS | IntCurvesFace-equivalent via trimesh RayMeshIntersector on the final B-rep tessellation; samples at 14 span stations and ~30 streamwise locations for each blade population; N from frozen camber surface; entry-to-exit distance along −N.; 714 valid rays; nominal minimum 0.3168 mm at splitter tip trailing edge |
+| 沿叶高最小法向叶片厚度估计（最终实体网格射线法） | 0.378 mm | >= 0.3 | PASS | IntCurvesFace-equivalent via trimesh RayMeshIntersector on the final B-rep tessellation; samples at 14 span stations and ~30 streamwise locations for each blade population; N from frozen camber surface; entry-to-exit distance along −N.; 711 valid rays; nominal minimum 0.3168 mm at splitter tip trailing edge |
 
 - **14 片叶片核验：**在最终 B-rep 三角化的 z=6.0 mm 平面上截取封闭轮廓，投影后用 r=37.0 mm 圆周切割，得到 28 次交点与 14 个独立材料区间；平均节距 25.713°，与 360°/14 = 25.714° 一致。构造日志记录 7 主 + 7 分流工具，全部融合后仍为单体。
-- **最小法向厚度估计：**IntCurvesFace-equivalent via trimesh RayMeshIntersector on the final B-rep tessellation; samples at 14 span stations and ~30 streamwise locations for each blade population; N from frozen camber surface; entry-to-exit distance along −N. 共请求 798 条，有效 714 条；最薄弱点位于 m=0.9768、u=0.975、分流叶片，测得 0.3775 mm；名义最小 0.3168 mm。
+- **最小法向厚度估计：**IntCurvesFace-equivalent via trimesh RayMeshIntersector on the final B-rep tessellation; samples at 14 span stations and ~30 streamwise locations for each blade population; N from frozen camber surface; entry-to-exit distance along −N. 共请求 798 条，有效 711 条；最薄弱点位于 m=0.9768、u=0.975、分流叶片，测得 0.3783 mm；名义最小 0.3168 mm。
 
 **参考值对拍（仅 sanity check，不作为交付结果）：**
 
@@ -171,8 +171,8 @@
   `σθ(ri) = (3+ν)/4 · ρ · ω² · [ro² + (1−ν)/(3+ν) · ri²]`，ro = R2 = 37.5 mm，ri = 6.0 mm，ν = 0.34，ρ = 4430 kg/m³。
 
 - 代入得 **σθ(ri) = 414.228 MPa**；按项目 Rp0.2 = 880 MPa 与要求筛算 SF = 1.5，许用应力 = 586.667 MPa。筛算安全系数 **SF = 2.124**，大于 1.5，通过。
-- 从最终 B-rep 再导入得到的质量 0.266191 kg、Izz（质心系）1.35165293e-04 kg·m²；在 85,000 rpm 下的旋转动能 5.355 kJ。
-- 由独立叶片 B-rep 体积 / 质心积分得到的两组叶片离心力：单主叶片 3.287 g，r_com = 18.640 mm，F = 4854.8 N；单分流叶片 1.414 g，r_com = 27.393 mm，F = 3068.4 N；7+7 合计 **55462.5 N**。此处未做叶根名义应力换算，也不据此给出强度判定。
+- 从最终 B-rep 再导入得到的质量 0.266365 kg、Izz（质心系）1.35226200e-04 kg·m²；在 85,000 rpm 下的旋转动能 5.357 kJ。
+- 由独立叶片 B-rep 体积 / 质心积分得到的两组叶片离心力：单主叶片 3.308 g，r_com = 18.655 mm，F = 4888.9 N；单分流叶片 1.410 g，r_com = 27.389 mm，F = 3060.2 N；7+7 合计 **55643.4 N**。此处未做叶根名义应力换算，也不据此给出强度判定。
 - **局限：**该圆盘公式不含叶片离心载荷、轮毂加厚、孔边应力集中、热载、陀螺载荷、振动、低周疲劳与材料许用值分散性；不能把 SF = 2.12 解读为真实叶轮已通过强度认证。下一阶段必须做含圆角的三维 FEA、LCF/HCF 与超速试验规划。
 
 ## 7. 制造关注点（定性）
@@ -203,19 +203,19 @@
 
 - 主重建命令：`python build.py`（从冻结输入读取，生成 CAD、指标、图纸、渲染、评审册、网页与 README）。在空输出目录/全新副本中会从零生成；已有已验证中间产物时自动复用 CAD 与原始渲染以加速，并重建指标、文档、网页、测试与清单；`python build.py --from-scratch` 可强制全量重算。默认会运行测试并在最终文档中写入真实结果。
 - 测试命令：`python -m pytest -q`（JUnit 摘要写至 `out/test_results.xml`，并汇总到 `metrics.tests`）。
-- **本次测试摘要：**`12 passed, 0 failed, 0 skipped`，耗时 23.00 s；命令 `python -m pytest -q`。
+- **本次测试摘要：**`12 passed, 0 failed, 0 skipped`，耗时 22.08 s；命令 `python -m pytest -q`。
   - `tests.test_artifacts::test_all_p0_artifacts_exist_and_are_nonempty` — passed（0.00 s）
   - `tests.test_artifacts::test_renders_are_rgb_and_large_enough` — passed（0.01 s）
-  - `tests.test_artifacts::test_review_and_drawing_pdfs` — passed（0.12 s）
+  - `tests.test_artifacts::test_review_and_drawing_pdfs` — passed（0.14 s）
   - `tests.test_artifacts::test_metrics_shape_and_required_sections` — passed（0.00 s）
   - `tests.test_artifacts::test_web_is_offline_and_measured` — passed（0.01 s）
-  - `tests.test_artifacts::test_source_has_no_placeholder_core_stubs` — passed（0.00 s）
+  - `tests.test_artifacts::test_source_has_no_placeholder_core_stubs` — passed（0.13 s）
   - `tests.test_cad_quality::test_final_brep_is_one_valid_closed_solid_with_bore_and_14_blades` — passed（4.57 s）
-  - `tests.test_cad_quality::test_step_roundtrip_volume_and_bbox_agree` — passed（4.16 s）
-  - `tests.test_cad_quality::test_stl_and_glb_match_final_brep_mass_properties` — passed（4.16 s）
+  - `tests.test_cad_quality::test_step_roundtrip_volume_and_bbox_agree` — passed（4.09 s）
+  - `tests.test_cad_quality::test_stl_and_glb_match_final_brep_mass_properties` — passed（4.67 s）
   - `tests.test_engineering::test_1d_and_rotating_disc_hand_calculations` — passed（0.00 s）
   - `tests.test_engineering::test_one_d_additional_physics_and_limit_logic` — passed（0.00 s）
-  - `tests.test_engineering::test_thickness_perturbation_10pct_regenerates_parameterised_blade` — passed（8.50 s）
+  - `tests.test_engineering::test_thickness_perturbation_10pct_regenerates_parameterised_blade` — passed（6.65 s）
 - 文档最终化后的产物快速复核：`4 passed, 0 failed`。
 - 运行环境：Python 3.12.10；Windows-11-10.0.26300-SP0；CadQuery/OCP、SciPy、NumPy、trimesh、ReportLab、PyMuPDF、Playwright、Blender Cycles 等版本见 `requirements.txt` 与 `out/build.log`。
 - 离线网页可由 `python -m http.server 8000 -d web` 预览，不引用 CDN 或外链字体 / 脚本 / 图片。`build.py` 用无头 Chromium 在 1440×900 与 390×844 实测并保存截图到 `out/web_screenshots/`。
