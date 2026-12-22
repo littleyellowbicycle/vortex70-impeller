@@ -108,8 +108,8 @@
 <text x="207.000" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">27.5</text>
 <text x="223.500" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">23.5</text>
 <text x="240.500" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">30.0</text>
-<text x="257.500" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">31</text>
-<text x="275.000" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">14</text>
+<text x="257.500" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">45</text>
+<text x="275.000" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">45</text>
 <text x="294.500" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">0.0</text>
 <text x="316.500" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">0.0</text>
 <text x="339.000" y="48.200" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">0.0</text>
@@ -119,63 +119,63 @@
 <text x="207.000" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">25.5</text>
 <text x="223.500" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">24.0</text>
 <text x="240.500" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">26.8</text>
-<text x="257.500" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">32</text>
-<text x="275.000" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">16</text>
-<text x="294.500" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">20.8</text>
-<text x="316.500" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">21.3</text>
-<text x="339.000" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">29.4</text>
+<text x="257.500" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">46</text>
+<text x="275.000" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">46</text>
+<text x="294.500" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">12.6</text>
+<text x="316.500" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">9.0</text>
+<text x="339.000" y="51.050" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">7.7</text>
 <text x="178.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">0.30</text>
 <text x="191.000" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">14.8</text>
 <text x="207.000" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">22.0</text>
 <text x="223.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">25.2</text>
 <text x="240.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">22.4</text>
-<text x="257.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">34</text>
-<text x="275.000" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">20</text>
-<text x="294.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">50.6</text>
-<text x="316.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">49.6</text>
-<text x="339.000" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">62.6</text>
+<text x="257.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">48</text>
+<text x="275.000" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">48</text>
+<text x="294.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">30.5</text>
+<text x="316.500" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">21.5</text>
+<text x="339.000" y="53.900" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">17.7</text>
 <rect x="174.20" y="54.35" width="227.60" height="2.85" rx="0" fill="#F5F8FA" stroke="none" stroke-width="0.3" />
 <text x="178.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">0.45</text>
 <text x="191.000" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">19.0</text>
 <text x="207.000" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">17.2</text>
 <text x="223.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">27.6</text>
 <text x="240.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">17.5</text>
-<text x="257.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">38</text>
-<text x="275.000" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">26</text>
-<text x="294.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">80.8</text>
-<text x="316.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">77.4</text>
-<text x="339.000" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">91.0</text>
+<text x="257.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">50</text>
+<text x="275.000" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">50</text>
+<text x="294.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">49.5</text>
+<text x="316.500" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">35.1</text>
+<text x="339.000" y="56.750" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">28.0</text>
 <text x="178.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">0.60</text>
 <text x="191.000" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">24.0</text>
 <text x="207.000" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">12.5</text>
 <text x="223.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">30.6</text>
 <text x="240.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">13.0</text>
-<text x="257.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">43</text>
-<text x="275.000" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">34</text>
-<text x="294.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">102.5</text>
-<text x="316.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">97.3</text>
-<text x="339.000" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">110.2</text>
+<text x="257.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">52</text>
+<text x="275.000" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">52</text>
+<text x="294.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">64.4</text>
+<text x="316.500" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">46.4</text>
+<text x="339.000" y="59.600" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">36.8</text>
 <rect x="174.20" y="60.05" width="227.60" height="2.85" rx="0" fill="#F5F8FA" stroke="none" stroke-width="0.3" />
 <text x="178.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">0.75</text>
 <text x="191.000" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">29.2</text>
 <text x="207.000" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">8.5</text>
 <text x="223.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">33.8</text>
 <text x="240.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">11.9</text>
-<text x="257.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">48</text>
-<text x="275.000" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">43</text>
-<text x="294.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">116.5</text>
-<text x="316.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">108.1</text>
-<text x="339.000" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">117.9</text>
+<text x="257.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">54</text>
+<text x="275.000" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">54</text>
+<text x="294.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">75.1</text>
+<text x="316.500" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">53.6</text>
+<text x="339.000" y="62.450" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">41.3</text>
 <text x="178.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">0.88</text>
 <text x="191.000" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">34.2</text>
 <text x="207.000" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">5.2</text>
 <text x="223.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">36.2</text>
 <text x="240.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">10.6</text>
-<text x="257.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">52</text>
-<text x="275.000" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">51</text>
-<text x="294.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">125.7</text>
-<text x="316.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">114.8</text>
-<text x="339.000" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">122.1</text>
+<text x="257.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">55</text>
+<text x="275.000" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">55</text>
+<text x="294.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">82.8</text>
+<text x="316.500" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">58.9</text>
+<text x="339.000" y="65.300" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">44.5</text>
 <rect x="174.20" y="65.75" width="227.60" height="2.85" rx="0" fill="#F5F8FA" stroke="none" stroke-width="0.3" />
 <text x="178.500" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">1.00</text>
 <text x="191.000" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">37.5</text>
@@ -184,9 +184,9 @@
 <text x="240.500" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">9.0</text>
 <text x="257.500" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">55</text>
 <text x="275.000" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">55</text>
-<text x="294.500" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">130.4</text>
-<text x="316.500" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">118.4</text>
-<text x="339.000" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">124.6</text>
+<text x="294.500" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">87.3</text>
+<text x="316.500" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">62.2</text>
+<text x="339.000" y="68.150" font-size="2.250" fill="#10212F" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="400" text-anchor="middle">46.8</text>
 <text x="174.000" y="75.300" font-size="2.300" fill="#52677A" font-family="DengXian, Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400">r / z 单位 mm；β / θ 单位 deg；PCHIP 保形插值；θ 沿流向积分为实测曲线数据（metrics.model_curves）</text>
 <text x="174.000" y="88.000" font-size="3.250" fill="#10212F" font-family="DengXian, Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700">DEFINITION NOTES  /  定义与建模说明</text>
 <text x="174.000" y="95.000" font-size="2.600" fill="#B7653B" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="700">01</text>
@@ -194,7 +194,7 @@
 <text x="208.000" y="95.000" font-size="2.420" fill="#52677A" font-family="DengXian, Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400">轮毂/后盘由冻结 (r,z) 多边形绕 +Z 回转；Ø12.0 通孔与 3 处 45° 倒角直接进入母体轮廓。</text>
 <text x="174.000" y="103.200" font-size="2.600" fill="#B7653B" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="700">02</text>
 <text x="182.000" y="103.200" font-size="2.750" fill="#10212F" font-family="DengXian, Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700">叶尖包络</text>
-<text x="208.000" y="103.200" font-size="2.420" fill="#52677A" font-family="DengXian, Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400">shroud 曲线是 14 片叶片的自由叶尖外轮廓，不是实体机匣；0.30 mm 运行间隙仅设计备注，未建模。</text>
+<text x="208.000" y="103.200" font-size="2.420" fill="#52677A" font-family="DengXian, Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400">shroud 曲线是 9 片单排主叶片的自由叶尖外轮廓，不是实体机匣；0.30 mm 运行间隙仅设计备注，未建模。</text>
 <text x="174.000" y="111.400" font-size="2.600" fill="#B7653B" font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="700">03</text>
 <text x="182.000" y="111.400" font-size="2.750" fill="#10212F" font-family="DengXian, Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700">三元中面</text>
 <text x="208.000" y="111.400" font-size="2.420" fill="#52677A" font-family="DengXian, Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400">θ_c(m,u)=∫ cotβ(m,u)/r · ds_u/dm dm；前缘径向积叠 θ_c(0,u)=0；PCHIP 插值 2001 点积分。</text>
